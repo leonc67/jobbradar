@@ -1,18 +1,18 @@
 {
- "cursor": "/api/v1/feed/6f658f9f-2acd-47dc-a6aa-7309b28def09",
+ "cursor": "/api/v1/feed/ab224b03-3894-4aa4-9592-9a5018b8b1c5",
  "ads": {
   "7291f326-1537-4185-895e-b8057375c770": {
    "source": "nav",
    "sourceId": "7291f326-1537-4185-895e-b8057375c770",
    "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7291f326-1537-4185-895e-b8057375c770",
    "company": "Nordseter Drift Renholdsservice",
-   "title": "Intern renholder Nordseter",
+   "title": "Intern renholder Nordseter, fleksibel extrajobb",
    "locations": [
     "Lillehammer"
    ],
    "deadline": null,
    "rolling": true,
-   "text": "Intern renholder Til våre anlegg på Nordseter søker vi en intern renholder til fellesarealer, leiligheter og hytter. Hva vi ser etter Du er kanskje faglært renholder Du har dokumenterbar erfaring fra renhold Du behersker et skandinavisk språ i skrift og tale Du har plettfri vandel Du har førerkort og bil Arbeidsoppgaver Din arbeidsoppgave vil være løpende fast renhold på fellesarealer med støvsugning, avtørring av overflater og innvendige vinduer. I tillegg vil oppgavene suppleres med løpende renhold på våre hytter og leiligheter på Nordseter etter gjesteopphold. Du vil og inngå i vår løpende og sesongtilpassede renhold, herunder vask av utstyr, vinduesvask, opptelling og supplering samt rundvask. Vi tilbyr Ordnede lønn og arbeidsforhold etter offentlige tariffer Fleksibel jobb Fast jobb",
+   "text": "Intern renholder Til våre anlegg på Nordseter søker vi interne renholdere til fellesarealer, utleieleiligheter og hytter. Sesong og fast. Hva vi ser etter Du er kanskje faglært renholder Du har dokumenterbar erfaring fra renhold Du behersker et skandinavisk språ i skrift og tale Du har plettfri vandel Har Du i tillegg førerkort og bil er det en fordel. Arbeidsoppgaver Din arbeidsoppgave vil være løpende fast renhold på fellesarealer med støvsugning, avtørring av overflater og innvendige vinduer. I tillegg vil oppgavene suppleres med løpende renhold på våre hytter og leiligheter på Nordseter etter gjesteopphold. Du vil og inngå i vår løpende og sesongtilpassede renhold, herunder vask av utstyr, vinduesvask, opptelling og supplering samt rundvask. Vi tilbyr Ordnede lønn og arbeidsforhold etter offentlige tariffer Fleksibel jobb Fast jobb Buss 500 fra Lillehammer til døren",
    "categories": [
     "Salg og service",
     "Renholdere og renovasjon",
@@ -893,7 +893,13 @@
    "deadline": null,
    "rolling": true,
    "text": "Om stillingen Vi søker en engasjert og dyktig nyfødtintensivsykepleier for en spennende sommerjobb i Trondheim, Norge. Dette er en unik mulighet for deg som ønsker å kombinere faglig utvikling med en fantastisk sommeropplevelse i en av Norges vakreste byer. Arbeidsoppgaver Som nyfødtintensivsykepleier hos oss vil du ha ansvar for pleie og behandling av nyfødte og premature barn som krever intensivbehandling. Du vil arbeide tett med et tverrfaglig team av leger, sykepleiere og annet helsepersonell for å sikre best mulig omsorg for de minste pasientene. Kvalifikasjoner Autorisasjon som sykepleier i Norge Videreutdanning innen nyfødtintensiv eller relevant klinisk erfaring God faglig og klinisk vurderingsevne Gode kommunikasjonsevner og evne til å arbeide i team Evne til å arbeide strukturert og selvstendig i en krevende klinisk hverdag Vi tilbyr Gratis reise og bolig under arbeidsoppdraget Konkurransedyktige lønnsbetingelser Overtidstillegg og 12 % feriepenger Full fleksibilitet – du bestemmer selv når og hvor mye du vil jobbe Pensjonsopptjening og gode forsikringsordninger Tett og personlig oppfølging fra bemanningskonsulent som selv er sykepleier Søknad Er du den vi søker etter? Vi ser frem til å høre fra deg!",
-   "categories": []
+   "categories": [
+    "Helse og sosial",
+    "Sykepleier",
+    "spesialsykepleier",
+    "Intensivsykepleier",
+    "Spesialsykepleiere"
+   ]
   },
   "22f02ef5-713c-4dc5-a3d5-f6a3ca8229fa": {
    "source": "nav",
@@ -904,10 +910,16 @@
    "locations": [
     "Oslo"
    ],
-   "deadline": null,
-   "rolling": true,
+   "deadline": "2027-01-09",
+   "rolling": false,
    "text": "Product Designer Intern, Summer 2027 at Ardoq Please note that this is an in-person internship Monday-Friday at our Oslo offices. The Ardoq Story Ardoq is one of Norway’s most exciting scale-ups - a truly global company built out of Oslo. We are a SaaS platform that helps organizations understand, manage, and evolve their complex digital landscape. By providing a dynamic, collaborative &#34;digital twin&#34; of their business, we connect systems, people, and processes to drive better decision-making and accelerate digital transformation. Today, we help some of the world’s most complex organizations (like ExxonMobil and British Telecom) gain clarity in a changing world. We are backed by leading global tech investors, including EQT and One Peak , giving us the stability of a mature company with the speed and soul of a startup. About the Role As a Product Designer Intern at Ardoq, you will play a key role in shaping how our customers experience the next generation of business tools. This is not just about creating wireframes and mockups (though you will do plenty of that); it is about making complex systems feel simple, intuitive, and engaging. You will collaborate closely with engineers, product managers, and fellow designers to turn ideas into prototypes, test concepts with users, and bring solutions to life. Your work will directly influence how our clients, including some of Norway’s leading enterprises, interact with our platform every day. If you are curious, eager to learn, and ready to combine creativity with problem solving, this is your chance to grow as a designer while making a tangible impact on a fast scaling international product. Dates - June 14th until August 13th, with flexibility to accommodate university schedules where necessary. What you’ll do Research and Test: Work closely with your team on feature development by conducting user research and testing during project time. Grow Your Skills: Learn when to use low fidelity and high fidelity work to m",
-   "categories": []
+   "categories": [
+    "Kultur og kreative yrker",
+    "Design, grafisk arbeid og illustrasjon",
+    "industridesigner",
+    "Produktdesigner",
+    "Produkt- og klesdesignere"
+   ]
   },
   "68b4878f-645b-441a-a452-aafdf07b88d0": {
    "source": "nav",
@@ -923,9 +935,59 @@
    "text": "Om oss Bane NOR har ansvaret for infrastrukturen på jernbanen i Norge, og drifter, vedlikeholder og bygger jernbane over hele landet. Med en sikker og tilgjengelig jernbaneinfrastruktur skal vi legge grunnlaget for trafikkvekst og grønn mobilitet gjennom gode knutepunkt for passasjerer og gods. Vi styrer trafikken på jernbanen og forvalter og utvikler jernbaneeiendom. Hos oss vil du oppleve å få kollegaer med en sterk tro på, og engasjement for å løse oppdraget vårt. Vi ønsker oss kollegaer med ulike kompetanser, fagkombinasjoner, livserfaring og perspektiver for å bidra til enda bedre oppgaveløsning, fordi inkludering og mangfold er en styrke. Konsernregnskap i Bane NOR gjennomfører nå en rekke strategiske grep for å styrke- og profesjonalisere funksjonen. Som del av dette arbeidet har «Konsolidering og Intern kontroll» nylig blitt etablert som en egen enhet innen Konsernregnskap i Bane NOR. Denne enheten vil bli sentral i arbeidet med å sikre og videreutvikle kvaliteten i finansiell rapportering gjennom å koble forretningsforståelse sammen med regnskapsfaglige problemstillinger og løfte modenheten på intern kontroll over finansiell rapportering. Som leder for konsolidering og internkontroll vil du ha resultat-, personal- og fagansvar for enheten. Stillingen vil rapportere til Direktør Konsernregnskap og inngå i ledergruppen i Konsernregnskap. Stillingen er en synlig rolle og gir en unik mulighet til å kombinere ledelse med solid regnskapsfaglig kompetanse og virksomhetsforståelse, drive utviklingsarbeid gjennom profesjonalisering av regnskapsfunksjonen- og regnskapsprosesser, samt bidra til å løfte modenheten på intern kontroll over finansiell rapportering. Ansvarsområder Videreutvikle, og følge opp etterlevelsen av konsernets regnskapsprinsipper og konsolideringsprinsipper gjennom å være en synlig og sentral ressursperson. Være sterk pådriver for kvalitet i finansiell rapportering gjennom oppfølging, veiledning, faglig støtte og kvalitetssikring innen regnskapsfa",
    "categories": [
     "Kontor og økonomi",
-    "Personal, arbeidsmiljø og rekruttering",
-    "Leder for medarbeiderrelasjoner",
-    "Organisasjonsrådgivere"
+    "Økonomi, statistikk og regnskap",
+    "Utdanning",
+    "Forskningsarbeid",
+    "økonom",
+    "Regnskapsfører",
+    "Revisjonsfagkonsulent",
+    "Økonom",
+    "Regnskapsførere",
+    "Rådgivere/forskere, samfunnsøkonomi"
+   ]
+  },
+  "30f799e4-7e60-4f7b-b4f3-3ec76dc3e4a1": {
+   "source": "nav",
+   "sourceId": "30f799e4-7e60-4f7b-b4f3-3ec76dc3e4a1",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/30f799e4-7e60-4f7b-b4f3-3ec76dc3e4a1",
+   "company": "Fellesutlysning Hjemmetjenesten, Lillehammer kommune",
+   "title": "Vil du ha en spennende og lærerik sommerjobb?",
+   "locations": [
+    "Lillehammer"
+   ],
+   "deadline": "2027-01-06",
+   "rolling": false,
+   "text": "Vi søker etter sommervikarer i Hjemmetjenesten for sommeren 2027 En sommerjobb som vil gi deg relevant praksis hvis du ønsker å utdanne deg innen helse. Vi har godt kvalifisert personale som hver dag gir ulike tjenester til mange av kommunens innbyggere. Vårt mål er å bidra til at flest mulig kan bo trygt og godt hjemme. Liker du en aktiv og variert arbeidsdag der du får lære mye, gjøre en viktig innsats og spre hverdags glede? Da vil vi gjerne ha deg med på laget i sommer! Hjemmetjenesten er et av de største tjenesteområdene i Lillehammer kommune og omfatter hjemmesykepleie, praktisk bistand, brukerstyrt personlig assistanse (BPA). Vi er samlokalisert sentralt i byen med gode muligheter for kollektiv transport og parkering for ansatte. Avdelinger i Hjemmetjenesten det søkes sommervikarer til: Hjemmetjenesten ( Øst, Nord, Sentrum, Sør og Vest). Arbeidsoppgaver Pleie og stell Hjelpe mennesker i matsituasjon, tilberede mat Medisinutdeling Praktisk bistand Aktivisering og rehabilitering Kvalifikasjoner Du må beherske svært godt norsk språk muntlig og skriftlig, tilsvarende nivå B2 Du må være fylt 18 år for å komme i betraktning Motivasjon og ønske om å jobbe tett på mennesker er en forutsetning Du må ha førerkort klasse B for å kunne jobbe i hjemmetjenesten Personlige egenskaper Du må være positiv og ha arbeidslyst. Du må like å arbeide både selvstendig og i team. Du må være fleksibel og like å arbeide variert. Du må ha et ønske om personlig læring og utvikling. Personlig egnethet vil bli vektlagt. Vi tilbyr En organisasjon som er i utvikling med stort faglig fokus og evne til utvikling. Variert arbeidsdag med utfordringer og lærerike oppgaver. Lønn etter tariff. Sykepleierstudenter har høyere avlønning etter å ha bestått 120 studiepoeng. Gode forsikrings- og pensjonsordninger Eget opplæringsprogram med fagsykepleier i forkant av opplæring i avdelingen. Vi har behov for vikarer fra uke 25 - 33, men har du mulighet for å jobbe som vikar før denne perioden er det fint. D",
+   "categories": [
+    "Helse og sosial",
+    "Andre helseyrker",
+    "pleiemedhjelper",
+    "Pleieassistent",
+    "Andre pleiemedarbeidere"
+   ]
+  },
+  "5b02b3e4-6c29-44d5-a3a2-c35c325c76f5": {
+   "source": "nav",
+   "sourceId": "5b02b3e4-6c29-44d5-a3a2-c35c325c76f5",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5b02b3e4-6c29-44d5-a3a2-c35c325c76f5",
+   "company": "First Camp",
+   "title": "Sommerjobb hos First Camp Bud",
+   "locations": [
+    "Bud"
+   ],
+   "deadline": "2027-03-01",
+   "rolling": false,
+   "text": "Har du lyst på en variert og spennende sommerjobb? Vi søker nå engasjerte sommervikarer som ønsker å bli en del av teamet vårt hos First Camp Bud Hustadvika! Vi ser etter deg som kunne tenke deg å jobbe med renhold og resepsjon . Arbeidsoppgavene vil blant annet bestå av: Renhold av hytter, sanitæranlegg og fellesområder. Ta imot gjester og sørge for at de får en hyggelig velkomst. Betjene resepsjonen og hjelpe gjester med spørsmål og praktisk informasjon. Hvem ser vi etter? Vi ønsker oss deg som er positiv, serviceinnstilt og liker å jobbe med mennesker. Du er ansvarsfull, fleksibel og trives med varierte arbeidsoppgaver. Erfaring er en fordel, men ikke et krav – vi sørger for nødvendig opplæring! Tilgjengelighet: Vi søker deg som har mulighet til å jobbe gjennom sommersesongen. Det er en fordel om du kan jobbe sammenhengende i hele eller store deler av sesongen. Hos oss får du en aktiv og variert arbeidshverdag, hyggelige kollegaer og muligheten til å bli med på sommeren som byr på mange spennende møter med gjester fra både inn- og utland. Høres dette ut som noe for deg? Send oss en søknad eller ta kontakt for en uforpliktende prat. Vi gleder oss til å høre fra deg! &#x1f4cd; First Camp Bud Hustadvika Søknad Søknader vurderes fortløpende. Ikke vent med å sende inn søknaden dersom dette høres ut som en jobb for deg!",
+   "categories": [
+    "Reiseliv og mat",
+    "Reiseliv, hotell og overnatting",
+    "Salg og service",
+    "Renholdere og renovasjon",
+    "kontorrengjører",
+    "Campingplassmedarbeider",
+    "Renholdsmedarbeider (bedrift)",
+    "Hotellresepsjonister",
+    "Renholdere i virksomheter"
    ]
   }
  }
