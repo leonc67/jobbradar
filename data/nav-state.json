@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/a37fae7a-753b-4c59-ae23-60ad0c62cb90",
+ "cursor": "/api/v1/feed/4e0b5e82-e47e-4e8d-b15f-244e4a9c5b28",
  "ads": {
   "7291f326-1537-4185-895e-b8057375c770": {
    "source": "nav",
@@ -422,57 +422,6 @@
     "Andre pleiemedarbeidere"
    ]
   },
-  "3996dc5e-1571-47c8-b23d-33bf44a1ca1e": {
-   "source": "nav",
-   "sourceId": "3996dc5e-1571-47c8-b23d-33bf44a1ca1e",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/3996dc5e-1571-47c8-b23d-33bf44a1ca1e",
-   "company": "BAMA Gruppen AS",
-   "title": "Søk Summer Internship i BAMA!",
-   "locations": [
-    "Oslo"
-   ],
-   "deadline": "2026-12-06",
-   "rolling": false,
-   "text": "Hver dag sørger BAMA for at frukt og grønt kommer frem til butikker, kantiner og restauranter over hele landet. Bak dette ligger arbeid med logistikk, data, innkjøp, plantefag, økonomi og beredskap samt en rekke andre utfordringer som venter på gode løsninger. I sommer vil vi at du tar tak i dette! Vi ser etter deg som er på 3. eller 4. året av utdanningen din - enten du tar en bachelor eller mastergrad. Hos oss kan du studere alt fra IT/teknologi, ingeniørfag og plantevitenskap til økonomi, logistikk, markedsføring og samfunnssikkerhet. Vi har prosjekter på tvers av hele konsernet, og trenger din kompetanse til å løse reelle caser. I BAMA blir du en del av et sterkt fagmiljø der du får teste ut kunnskapen din i praksis. Det krever energi - derfor har vi døgnåpent treningssenter, sunn og rimelig kantinemat, og selvfølgelig fersk frukt til enhver tid. Du vil bygge nettverk og bli en del av et godt studentmiljø med faglige og sosiale sammenkomster gjennom sommeren. Er du klar for en lærerik sommer der du bidrar til en sunnere og ferskere framtid? Sjekk ut prosjektene under, og send oss din søknad! 1. Emballasje, matsvinn og natur ♻️ Bli med å utvikle BAMAs arbeid innen naturrisiko og sikre at vi tar vare på så mye som mulig av råvarene lengst mulig. Gjennom prosjektene vil du komme tett på BAMAs verdikjede og ha fokus på å sikre riktig emballasje med best mulig holdbarhet som møter fremtidige krav. Du vil også jobbe med å avdekke hvor svinn oppstår og definere gode tiltak for å redusere negativ påvirkning på naturen. 2. Forbrukerinnsikt og strategiske vekstmuligheter &#x1f34e; Hvordan får vi folk til å spise mer frukt og grønt? Du utforsker vekstmuligheter ved å analysere forbrukeratferd, trender og markedspotensial gjennom intervjuer, desk research, observasjoner og spørreundersøkelser. Innsikten bruker du til å peke på forbrukerbehov, mulighetsrom og nye konsepter som kan bidra til økt forbruk. 3. Masterdata, AI-overvåking og datakvalitet &#x1f916; Gode masterdata e",
-   "categories": [
-    "Bygg og anlegg",
-    "Andre ingeniører",
-    "IT",
-    "Utvikling",
-    "Kontor og økonomi",
-    "Økonomi, statistikk og regnskap",
-    "Kontor, forvaltning og saksbehandling",
-    "Natur og miljø",
-    "Miljøvern",
-    "Biologer, zoologer, botanikere",
-    "Salg og service",
-    "Markedsføring og reklame",
-    "Transport og lager",
-    "Speditør og befrakter",
-    "Logistikk, lagerarbeid og innkjøp",
-    "botanikkspesialist",
-    "Miljøvernrådgiver",
-    "Markedsanalytiker",
-    "Dynamics CRM utvikler",
-    "Kvalitetskonsulent",
-    "Transportkonsulent",
-    "Digitaliseringsrådgiver",
-    "Logistikkmedarbeider",
-    "Økonomikonsulent",
-    "Beredskapskoordinator (sikkerhet og beredskap)",
-    "DevOps-konsulent",
-    "Rådgiver innen jord- og plantefag",
-    "Miljøvernrådgivere",
-    "Reklame- og markedsføringsrådgivere",
-    "Programvareutviklere",
-    "Speditører og befraktere",
-    "Systemanalytikere/-arkitekter",
-    "Logistikkmedarbeidere",
-    "Regnskapsmedarbeidere",
-    "Høyere saksbehandlere i offentlig og privat virksomhet",
-    "Biologer, botanikere, zoologer mv."
-   ]
-  },
   "f249310d-ab96-4ee1-8d82-4898264f1c16": {
    "source": "nav",
    "sourceId": "f249310d-ab96-4ee1-8d82-4898264f1c16",
@@ -511,26 +460,6 @@
     "Ingeniør miljøteknikk",
     "Sivilingeniør miljøteknikk",
     "Sivilingeniører (miljøteknikk)"
-   ]
-  },
-  "2deb6db9-0e29-47c7-a062-be79389044ed": {
-   "source": "nav",
-   "sourceId": "2deb6db9-0e29-47c7-a062-be79389044ed",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/2deb6db9-0e29-47c7-a062-be79389044ed",
-   "company": "Nasjonal sikkerhetsmyndighet (NSM)",
-   "title": "Sommerjobb 2027 innen kryptologi",
-   "locations": [
-    "Fornebu"
-   ],
-   "deadline": "2026-12-06",
-   "rolling": false,
-   "text": "Nasjonal sikkerhetsmyndighet (NSM) har et nasjonalt ansvar for utvikling og evaluering av kryptosystemer og kryptoalgoritmer for bruk både sivilt og militært. NSM søker sommerstudenter som skal jobbe med kryptografi i en tidsperiode på ca. 7-8 uker sommeren 2027 Oppstart- og sluttdato kan være fleksibel, men er vanligvis fra midten av juni til midten av august. Arbeidsoppgaver Hva innebærer en sommerjobb hos NSM? Sommerjobben går ut på å gjennomføre et forskningsprosjekt, altså se på en gitt problemstilling tilknyttet kryptografi, gjøre undersøkelser og rapportere funnene. Eksempler på mulige emner inkluderer analyse av kryptografiske algoritmer og protokoller, implementasjon av kryptografi, kvantemekanikk i forbindelse med kvantedatamaskiner, samt andre emner som kan være relevant for kryptografi. Kvalifikasjoner Forutsetninger for å søke: Du er student innen matematikk, informatikk eller fysikk. Du har interesse for å lære og å løse problemer sammen med forskere. Det er en fordel å ha programmeringserfaring. Personlige egenskaper Du tar initiativ og er løsningsorientert Du er engasjert og har interesse for fagfeltet kryptografi Du er en positiv bidragsyter til et godt arbeidsmiljø Vi tilbyr Et faglig sterkt og inkluderende miljø. Trening i arbeidstiden samt treningsfasiliteter på arbeidsplassen. For spørsmål kan du kontakte Arne Tobias på arne-tobias-malkenes.odegaard&#64;nsm.no eller &#43;47 404 37 842. Stillingen lønnes i timelønn som konsulent (SKO 1065) med årslønn som tilsvarer kr 490 000 i 100% stilling. Det trekkes 2 % lovbestemt innskudd til Statens Pensjonskasse. Arbeidssted vil være Fornebu. Stillingen krever norsk statsborgerskap og det forutsettes at de som ansettes kan sikkerhetsklareres og autoriseres for Konfidensielt. Søknaden må inneholde søknadstekst, CV og karakterutskrift. Oppgi også eventuelle referanser som er relevante for stillingen. Du kan ikke ha bistillinger, bierverv, styreverv eller andre lønnede oppdrag som kan hemme eller sinke det o",
-   "categories": [
-    "Kontor og økonomi",
-    "Økonomi, statistikk og regnskap",
-    "Matematikere",
-    "Kryptograf",
-    "Matematikere, statistikere mv."
    ]
   },
   "4a2b378c-45b6-4512-9603-037cc0e26f79": {
@@ -1113,10 +1042,11 @@
    "rolling": false,
    "text": "Prosjekt JOB:U avdeling Stor-Elvdal søker ivrig og motivert ungdom til skogrelatert sommerjobb. Skogselskapet i Hedmark i samarbeid med Stor-Elvdal kommune søker etter 3 - 4 ungdommer til 4 ukers sommerjobb innen skogbruk for ukene 25 - 28 . Hovedmålet med sommerjobben er å gi en innføring i hvordan skogbruket utøves i dag, aktivt skogbrukskurs i ungskogpleie og praksis innen ungskogpleie/forhåndrydding. Arbeidsoppgaver Først vil hver deltager delta på et 3 dagers gratis kurs innen ungskopleie og forhåndsrydding. Kurset vil foregå på Sønsterud VGS. Mat og overnatting vil være inkludert. Lønn vil ikke bli gitt under kursperioden. Videre vil det bli gitt praksis med bruk av ryddesag innen skogrydding, ungskogpleie og forhåndsrydding under veiledning av arbeidsleder. Del tre vil gi en innføring i dagens skogbruk basert på følgende tema: Befaringer for å se på ulike skogforvaltningsoppgaver, bruk av digitale planleggingsrutiner Foryngelsesoppfølging, se på ulike tiltak som er gjennomført de siste årene Befaringer og oppfølging av skogsbilveier og bruer, veivedlikehold og veibygging Planlegging av ei skogsdrift, bruk av gps, digitale kart og planlegge gjennom å merke opp i felt Være med entreprenører og se deres hverdag, hogstmaskin og lassbærer, tømmerbil, tømmermåling etc. Bedriftsbesøk, se på verdikjeden fra stubbe til industri Kvalifikasjoner Vi søker kandidater fra Stor-Elvdal mellom 15 og 19 år som ønsker å lære mer om dagens skogbruk og som vil ta aktivt skogbrukskurs innen ungskogpleie og praktisere bruk av ryddesag. Personlige egenskaper Stort faglig engasjement Interesse for å lære om skogbruk Godt humør Gode samarbeidsevner Vi tilbyr En allsidig og variert sommerjobb med god oppfølging Lønn etter kommunal tariff Kontaktinformasjon John Olav Sundli, Rådgiver skogbruk, &#43;47 95220192, john.olav.sundli&#64;stor-elvdal.kommune.no Arbeidssted Storgata 103C 2480 Koppang Nøkkelinformasjon: Arbeidsgiver: Stor-Elvdal kommune Referansenr.: 5215766370 Stillingsprosent:",
    "categories": [
-    "Kontor og økonomi",
-    "Personal, arbeidsmiljø og rekruttering",
-    "Jobbanalytiker",
-    "Personal- og karriererådgivere"
+    "Natur og miljø",
+    "Skogbruk, gartnerarbeid og hagebruk",
+    "skogsarbeider",
+    "Skogassistent",
+    "Skogteknikere"
    ]
   },
   "5ccdaba8-1fd9-4550-ba58-d9a8bbaaae9b": {
@@ -1124,13 +1054,13 @@
    "sourceId": "5ccdaba8-1fd9-4550-ba58-d9a8bbaaae9b",
    "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5ccdaba8-1fd9-4550-ba58-d9a8bbaaae9b",
    "company": "Hop On AS",
-   "title": "Seasonal Bus Drivers – Norway | Summer 2027",
+   "title": "Seasonal Bus Drivers – Norway / Summer 2027",
    "locations": [
     "Oslo"
    ],
    "deadline": null,
    "rolling": true,
-   "text": "Are you an experienced, safety-conscious and service-minded bus driver looking for a seasonal opportunity in Norway? Hop On AS is recruiting professional bus drivers for the 2027 summer season. We are looking for reliable, customer-focused drivers who take pride in providing passengers with a safe, welcoming and high-quality travel experience. As a bus driver at Hop On AS, you will be an important part of both our daily operations and our guests’ experience. You will transport passengers safely, assist guests when needed and represent Hop On AS in a professional and positive manner. Your responsibilities • Drive passengers safely and professionally in accordance with planned routes, timetables, traffic regulations and company procedures. • Deliver friendly, helpful and professional customer service. • Contribute to a safe, positive and welcoming experience for our guests. • Complete daily vehicle checks and report faults, incidents and deviations. • Follow operational instructions and communicate effectively with the operations team. • Handle unexpected situations calmly, safely and professionally. • Represent Hop On AS in a positive, responsible and service-minded way. We are looking for you if you • Hold a valid Category D driving licence. • Hold valid professional driver qualifications for passenger transport, including CPC/YSK where applicable. • Have at least three years of documented experience as a bus or coach driver. • Have a good driving record and can meet the requirements for a Norwegian driver permit for professional passenger transport (kjøreseddel). • Are reliable, safety-conscious and comfortable taking responsibility. • Have strong customer-service and communication skills. • Remain calm, professional and solution-oriented in busy or unexpected situations. • Speak and understand English well. Norwegian or another Scandinavian language is an advantage, but not required. • Are available to work during the 2027 season , including weekends and public ho",
+   "text": "Bus drivers wanted for summer 2027 Hop On AS is hiring professional bus drivers for the 2027 season. You will drive guests safely and give them a friendly, professional experience. What we offer Seasonal job in an international team Salary by agreement Accommodation included Training in routes, safety and customer service Guidance with your kjøreseddel application, tax card (skattekort) and other practical paperwork Support from an experienced operations team Your tasks Drive passengers safely, following routes, timetables and traffic rules Give friendly customer service Do daily vehicle checks and report faults and incidents You have Valid Category D licence Valid CPC/YSK for passenger transport Minimum 2 years&#39; documented experience as a bus or coach driver Good driving record Good English; Norwegian is an advantage Availability for the 2027 season, including weekends and public holidays Work location and hours You will be assigned to a location (Oslo, Bergen, Stavanger, Trondheim, Ålesund or Haugesund) based on operational needs. Shift work, including weekends and public holidays. Start date is agreed closer to the season. Kjøreseddel (Norwegian professional driver permit) and documentation To drive passengers in Norway you need a Norwegian kjøreseddel in addition to your licence. We guide you through the process, including how to apply for your kjøreseddel and tax card (skattekort), and what documents you need before you start Applicants must be legally entitled to work in Norway and meet the requirements for kjøreseddel. Selected candidates are invited to Oslo before the season for a driving assessment, document check and medical exam. Final approval of licences, qualifications and kjøreseddel is made by the Norwegian authorities. How to apply Send your CV and include: A short description of your driving experience (employer, route type, period) Your Category D licence and CPC/YSK documentation",
    "categories": [
     "Transport og lager",
     "Tog-, sporvogn- og vegtrafikk",
@@ -1154,8 +1084,11 @@
    "categories": [
     "Helse og sosial",
     "Lege",
+    "Sykepleier",
+    "sykepleier",
     "Medisinstudent",
-    "Allmennpraktiserende leger"
+    "Allmennpraktiserende leger",
+    "Sykepleiere"
    ]
   },
   "b45828cd-2937-41e7-8109-90909f43f9b5": {
@@ -1175,6 +1108,25 @@
     "Bank finans forsikring",
     "Finansrådgiver",
     "Finans- og investeringsrådgivere"
+   ]
+  },
+  "05bb956a-957b-4983-b6b3-04e7a5de7ccd": {
+   "source": "nav",
+   "sourceId": "05bb956a-957b-4983-b6b3-04e7a5de7ccd",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/05bb956a-957b-4983-b6b3-04e7a5de7ccd",
+   "company": "BUP Grenland Sør, Sykehuset Telemark HF",
+   "title": "Medisinstudenter til sommerjobb i BUP Grenland Sør",
+   "locations": [
+    "Skien"
+   ],
+   "deadline": "2027-01-04",
+   "rolling": false,
+   "text": "Vi søker medisinstudenter til sommerjobb i BUP Grenland Sør Ønsker du relevant klinisk erfaring innen psykisk helsevern for barn og unge? Har du interesse for mennesker, liker tverrfaglig samarbeid og ønsker faglig utvikling i et spennende spesialfelt? BUP Grenland Sør har ledige sommerstillinger for medisinstudenter i sommerperioden. Hos oss blir du en del av et engasjert og tverrfaglig fagmiljø som arbeider for å bedre psykisk helse hos barn og unge. Vi tilbyr meningsfulle arbeidsoppgaver, tett oppfølging og muligheten til å få innsikt i et fagområde i stadig utvikling. Du vil samarbeide med erfarne fagpersoner og få erfaring med utredning, behandling og oppfølging av barn, unge og deres familier. Vi er en del av Avdeling for barn og unges psykiske helse (ABUP) ved Sykehuset Telemark. Ved seksjonen er det tilknyttet overleger, og du vil få veiledning og oppfølging av erfarne kolleger gjennom hele arbeidsperioden. Sykehuset Telemark tilbyr et fullt spesialiseringsløp innen barne- og ungdomspsykiatri. Arbeidsperioden er i hovedsak fra uke 25 til uke 33. Eventuelt planlagt fravær bes oppgitt i søknaden. Alle søkere må benytte Webcruiter. Attester og vitnemål må lastes opp som vedlegg i PDF format og legges ved søknaden. Opplysningene i CV- og rekrutteringsdatabasen oppbevares i henhold til EUs personvernforordning/GDPR (EU 2016/679). Arbeidsoppgaver Utredning og behandling, inkludert medikamentell behandling, av barn og unge i samarbeid med spesialist eller erfaren medarbeider Foreldre- og familieveiledning Konsultasjoner og samarbeid internt og med førstelinjetjenesten Oppgaver tilpasset kompetanse, erfaring og ferdigheter Kvalifikasjoner Medisinstudent med lisens er ønskelig Medisinstudenter som har fullført fjerde studieår oppfordres også til å søke Beherske norsk språk godt, både muntlig og skriftlig Gode IKT-kunnskaper Den som får tilbud om stillingen, må legge frem politiattest i henhold til helsepersonelloven § 20 a Personlige egenskaper Vi søker deg som: Har ",
+   "categories": [
+    "Helse og sosial",
+    "Lege",
+    "Medisinstudent",
+    "Allmennpraktiserende leger"
    ]
   }
  }
