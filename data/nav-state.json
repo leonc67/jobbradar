@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/2d55ded7-23a6-4083-834e-9930799ba5f2",
+ "cursor": "/api/v1/feed/f8eaf253-4837-4fa7-8036-48ddf9380908",
  "ads": {
   "7291f326-1537-4185-895e-b8057375c770": {
    "source": "nav",
@@ -787,24 +787,6 @@
     "Salgs- og markedssjefer"
    ]
   },
-  "b56516b5-1c84-4cfe-8748-a72099ed0293": {
-   "source": "nav",
-   "sourceId": "b56516b5-1c84-4cfe-8748-a72099ed0293",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b56516b5-1c84-4cfe-8748-a72099ed0293",
-   "company": "KLINIKK FOR ORTOPEDI, REVMATOLOGI OG HUDSYKDOMMER, St. Olavs hospital",
-   "title": "Sykepleiere ved Ortopedisk avdeling, intern vikarpool",
-   "locations": [
-    "Trondheim"
-   ],
-   "deadline": "2026-12-08",
-   "rolling": false,
-   "text": "Bli med og form fremtidens ortopediske sykepleietjeneste! Ortopedisk avdeling er en del av Klinikk for ortopedi, revmatologi og hudsykdommer , og holder til i Bevegelsessenteret på Øya i Trondheim. Vi er en høyspesialisert avdeling med kompetanse innen multitraumer, bruddskader, hånd- og brannskader, amputasjonskirurgi, sårkirurgi og protesekirurgi. Et hakk foran – hele tiden Vil du være med og forme en bærekraftig og fremtidsrettet sykepleietjeneste? Hos oss får du muligheten til å bidra i et sterkt fagmiljø med høyt fokus på pasientsikkerhet, fagutvikling og nytenkning. Vi jobber kontinuerlig med forbedringsprosjekter og effektive pasientforløp – alltid med pasientens behov i sentrum. Vi er i kontinuerlig utvikling og søker nå engasjerte og dyktige sykepleiere til avdelingens vikarpool, som ønsker å bidra til å styrke en av foretakets mest ambisiøse og innovative avdelinger. Du må påregne å arbeide ved flere av sengepostene internt i ortopedisk avdeling. Opplæring vil bli gitt på de sengepostene du skal utføre arbeid på. Seksjonene vi rekrutterer til: Ortopedisk traumatologi (OTS) - 6. etasje Mottar pasienter som øyeblikkelig hjelp Behandler alle typer bruddskader som krever operasjon Inkluderer en stor dagkirurgisk enhet Rekonstruktiv ortopedi/plastikkirurgi (ORS) - 5. etasje Elektive og akutte pasienter innen: Sårkirurgi Amputasjoner Brannskader Tumorkirurgi Korreksjonskirurgi Elektiv ortopedi og revmatologi/fast track protese (OES) – 4. og 5. etasje Protesekirurgi i kne og hofte Ryggkirurgi, både planlagt og øyeblikkelig hjelp Behandling og utredning av revmatiske lidelser Postoperative infeksjoner i implantater etter inngrep i rygg, proteser eller artroskopi. Vi har nå ledig 4 faste stillinger i ortopedisk vikarpool. Arbeidsoppgaver Utføre ortopediske og revmatologiske sykepleieprosedyrer Pre- og postoperativ sykepleie Tverrfaglig samarbeid med leger, fysioterapeuter og andre faggrupper Bidra til fagutvikling og kvalitetssikring av pasientforløp Ivareta pasien",
-   "categories": [
-    "Helse og sosial",
-    "Sykepleier",
-    "Sykepleiere"
-   ]
-  },
   "72a90d33-6023-4e21-90ab-8ed1d1e7176e": {
    "source": "nav",
    "sourceId": "72a90d33-6023-4e21-90ab-8ed1d1e7176e",
@@ -1099,10 +1081,11 @@
    "rolling": false,
    "text": "Om stillingen Ved NMBU Veterinærhøgskolen, Institutt for sports- og familiedyrmedisin, Seksjon for smådyrsykdommer er det ledig et internship innen indremedisin, smådyr. Stillingen er en 18 måneders 100% åremålsstilling. Det er ønskelig med oppstart fra april 2027. Indremedisinsk internship er en rekrutteringsstilling for veterinærer som ønsker å satse på en karriere innen indremedisinske sykdommer hos hund og katt. Stillingen vil gi en innføring i alle typer indremedisinske problemstillinger som kan oppstå hos hund og katt. Dette gjelder spesielt fagområdene gastroenterologi, nefrologi/urologi, respiratoriske lidelser, endokrinopatier, og immunmedierte sykdommer. Utredning og behandling av pasienter innen onkologi, kardiologi og nevrologi vil også inngå. Et indremedisinsk internship vil legge et godt grunnlag for forståelse av en problemorientert tilnærming til pasienter med et komplekst sykdomsbilde, ofte med diffuse symptomer eller flere samtidige sykdommer. Intern vil få ansvar for egne pasienter, men veiledes tett av spesialister innen fagfeltet. Der avanserte prosedyrer er en del av utredningen en intern har ansvar for, vil det gis mulighet for veiledning i å utføre disse selv; for eksempel endoskopi (luftveier, mage/tarm, urinveier), uttak av benmargsbiopsi, leddaspirat, og CSF, plassering av fôringssonder med mer. Stillingen er en opplæringsstilling, hvor det også inngår noe undervisning/veiledning av veterinærstudenter. Deltakelse i vakt ved Enhet for akutt- og intensivmedisin vil inngå i stillingen. Ved institutt for sports- og familiedyrmedisin jobber det i overkant av 50 veterinærer og ca. 70 dyrepleiere og andre teknisk ansatte. Mange av veterinærene har lang erfaring og det finnes europeiske og amerikanske spesialister innen mange fagområder. Ved indremedisinsk enhet utføres utredninger innenfor alle områder av faget, og som henvisningssykehus mottar vi mange interessante og utfordrende kasus. På Dyresykehuset på Ås har vi avansert, topp moderne utstyr",
    "categories": [
-    "Helse og sosial",
-    "Lege",
-    "Overlege indremedisin",
-    "Allmennpraktiserende leger"
+    "Natur og miljø",
+    "Veterinærer og dyrepleiere",
+    "allmennpraktiserende veterinær",
+    "Veterinær",
+    "Veterinærer"
    ]
   }
  }

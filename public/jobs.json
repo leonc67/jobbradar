@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:47:27.235Z",
+ "generatedAt": "2026-12-09T19:00:24.191Z",
  "sources": [
   {
    "id": "abakus",
@@ -14,7 +14,7 @@
   {
    "id": "nav",
    "ok": true,
-   "count": 50
+   "count": 49
   }
  ],
  "jobs": [
@@ -47,7 +47,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-10-30T16:42:56.908Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--windows-engineer-internship",
@@ -73,7 +73,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--software-engineer-internship",
@@ -99,7 +99,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--quantitative-researcher-internship",
@@ -125,21 +125,26 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "forsvarsbygg--summer-internship-2027",
    "company": "Forsvarsbygg",
-   "title": "Summer internship 2027",
+   "title": "Summer internship 2027 - Forsvarsbygg",
    "kind": "summer",
    "locations": [
     "Oslo"
    ],
    "deadline": "2026-12-15",
    "rolling": false,
-   "fromYear": null,
-   "toYear": null,
+   "fromYear": 2,
+   "toYear": 4,
    "sources": [
+    {
+     "source": "abakus",
+     "sourceId": "2692",
+     "url": "https://abakus.no/joblistings/2692-summer-internship-2027-forsvarsbygg"
+    },
     {
      "source": "nav",
      "sourceId": "498094ba-6064-4359-82cd-4ddc1f06e75f",
@@ -149,7 +154,7 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-11-19T14:28:27.289Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "livity--business-development-intern-jan-apr-2027",
@@ -173,7 +178,31 @@
    "flags": [],
    "score": 56,
    "firstSeen": "2026-12-01T23:56:14.525Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
+  },
+  {
+   "key": "sticos--sommerjobb-i-sticos",
+   "company": "Sticos",
+   "title": "Sommerjobb i Sticos",
+   "kind": "summer",
+   "locations": [
+    "Trondheim"
+   ],
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "fromYear": 2,
+   "toYear": 5,
+   "sources": [
+    {
+     "source": "abakus",
+     "sourceId": "2691",
+     "url": "https://abakus.no/joblistings/2691-sommerjobb-i-sticos"
+    }
+   ],
+   "flags": [],
+   "score": 65,
+   "firstSeen": "2026-12-09T19:00:24.191Z",
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "statens-vegvesen--vi-soker-100-sommerstudenter-fra-nord-til-sor",
@@ -207,7 +236,7 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "statsbygg--summer-internship-2027-bruk-kunnskapen-din-til-a-lose-utford",
@@ -231,7 +260,7 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--strategy-and-product-internship",
@@ -257,7 +286,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--quantitative-trader-internship",
@@ -283,7 +312,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--machine-learning-researcher-internship",
@@ -309,7 +338,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--linux-engineer-internship",
@@ -335,7 +364,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jane-street--hardware-engineer-fpga-asic",
@@ -361,7 +390,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "gintel-as--summer-internship-2027",
@@ -385,7 +414,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T16:42:56.908Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "autodesk--software-engineering-intern-summer-2027",
@@ -409,7 +438,7 @@
    "flags": [],
    "score": 71,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "jetbrains--jetbrains-internships",
@@ -431,7 +460,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "cisco--software-engineer-summer-internship",
@@ -455,7 +484,7 @@
    "flags": [],
    "score": 71,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "arm-norway-as--summer-internship-programs-2027",
@@ -479,7 +508,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "norconsult-digital-as--sommerjobb-innen-maskinlaering",
@@ -505,7 +534,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "norconsult-digital-as--sommerjobb-innen-teknologi-og-digitalisering",
@@ -531,7 +560,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "optio-incentives--optio-incentives-summer-internship",
@@ -555,7 +584,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "sopra-steria--sommerjobb-2027-teknologi",
@@ -582,7 +611,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   },
   {
    "key": "surplusmap--internship-data-engineer",
@@ -606,7 +635,7 @@
    "flags": [],
    "score": 56,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-08T16:47:27.235Z"
+   "lastSeen": "2026-12-09T19:00:24.191Z"
   }
  ]
 }
