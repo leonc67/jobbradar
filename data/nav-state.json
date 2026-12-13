@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/37e692c0-3e18-4cc0-be51-a32aa3e0292b",
+ "cursor": "/api/v1/feed/8a900fd2-2571-4414-9025-a0449d678fa1",
  "ads": {
   "7291f326-1537-4185-895e-b8057375c770": {
    "source": "nav",
@@ -1210,6 +1210,25 @@
     "Helse og sosial",
     "Sykepleier",
     "Sykepleiere"
+   ]
+  },
+  "f2ef6bd7-92d1-498c-a2b1-9843b5f40ffc": {
+   "source": "nav",
+   "sourceId": "f2ef6bd7-92d1-498c-a2b1-9843b5f40ffc",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f2ef6bd7-92d1-498c-a2b1-9843b5f40ffc",
+   "company": "Hunderfossen Hotel & Resort",
+   "title": "Servitører- sommerjobb (mulighet for tidligere oppstart)",
+   "locations": [
+    "Fåberg"
+   ],
+   "deadline": null,
+   "rolling": true,
+   "text": "Vi søker nå servitører til Hunderfossen Hotel & Resort. Som servitør er du en viktig del av gjestenes totalopplevelse. Er du serviceinnstilt, engasjert og trives med høyt tempo? Bli en del av vårt eventyrteam! Hva vi ser etter Er du en engasjert person som er sulten på nye utfordringer? Trives du i et hektisk miljø, og liker og jobbe på lag med andre? Er du fleksibel og løsningsorientert? Er du glad i å skape suksess med andre? Da ønsker vi deg på laget! Arbeidsoppgaver Som servitør hos oss vil du delta på ulike arrangement som møter, bryllup, kurs og selskaper. Arbeid vil være både dagtid og kveldstid, samt helger. Vi tilbyr Vi tilbyr en eventyrlig jobb i et av Norges største og mest kjente reisemål. Her har du gode muligheter for personlig og faglig utvikling med mange spennende arbeidsoppgaver og utfordringer. Vi tilbyr et dynamisk arbeidsmiljø med muligheter for personlig og faglig utvikling. Hos oss vil du bli en del av et dedikert team som jobber sammen for å skape minneverdige opplevelser for våre gjester.",
+   "categories": [
+    "Reiseliv og mat",
+    "Restaurant",
+    "Servitør",
+    "Servitører"
    ]
   }
  }
