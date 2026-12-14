@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/8a900fd2-2571-4414-9025-a0449d678fa1",
+ "cursor": "/api/v1/feed/c0ef9c79-0463-40c2-9c0b-8830e554887c",
  "ads": {
   "7291f326-1537-4185-895e-b8057375c770": {
    "source": "nav",
@@ -167,10 +167,10 @@
    "title": "Vi søker 100 sommerstudenter fra nord til sør!",
    "locations": [
     "Oslo",
-    "Arendal",
-    "Bergen",
     "Trondheim",
-    "Tromsø"
+    "Tromsø",
+    "Bergen",
+    "Arendal"
    ],
    "deadline": "2027-01-10",
    "rolling": false,
@@ -494,24 +494,6 @@
     "Regnskapsmedarbeidere"
    ]
   },
-  "6704e3a1-2a54-48a7-a763-17a4c40207e5": {
-   "source": "nav",
-   "sourceId": "6704e3a1-2a54-48a7-a763-17a4c40207e5",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6704e3a1-2a54-48a7-a763-17a4c40207e5",
-   "company": "Havindustritilsynet",
-   "title": "Rådgiver/seniorrådgiver Intern sikkerhet",
-   "locations": [
-    "Stavanger"
-   ],
-   "deadline": "2026-12-13",
-   "rolling": false,
-   "text": "Vil du bidra til å sikre at Havtil etterlever sikkerhetsloven i praksis? Havindustritilsynet (Havtil) søker en erfaren rådgiver/seniorrådgiver til Intern sikkerhet og beredskap. Du får en sentral rolle i den daglige forvaltningen av personellsikkerhet, sikkerhetsgradert informasjon og graderte informasjonssystemer. Vi søker deg som har anvendt sikkerhetsloven i praksis, og som kan omsette regelverkskrav til sikre, dokumenterte og velfungerende tjenester. Du får en meningsfull sikkerhetsfaglig rolle i en virksomhet med et viktig samfunnsoppdrag, med mulighet til å påvirke hvordan forebyggende sikkerhet ivaretas i praksis. Du blir del av et tverrfaglig miljø som arbeider med å videreutvikle Havtils interne sikkerhet og beredskap. Stillingen rapporterer til sikkerhetsleder og samarbeider tett med øvrige deler av laget, andre stab og støttefunksjoner og faggrupperinger i Havtil. Havtil ønsker medarbeidere med ulik bakgrunn og erfaring velkommen til å søke. Arbeidsoppgaver Stillingen har følgende ansvarsområder: Personellsikkerhet: Forvaltning av sikkerhetsklarering, autorisasjon og løpende sikkerhetsmessig oppfølging gjennom hele ansettelsesforholdet. Gradert informasjon og tilgangsforvaltning: Faglig oppfølging av sikker håndtering av gradert informasjon og autorisert tilgang til graderte systemer og tjenester, i samarbeid med teknisk ansvarlige. Regelverk, internkontroll og forbedring: Oppfølging av krav i sikkerhetsloven med forskrifter, relevante rutiner og dokumentert etterlevelse, samt koordinering av kontroller, avviksoppfølging og forbedringer. Anskaffelses- og leverandørsikkerhet: Sikkerhetsfaglig støtte ved graderte anskaffelser, sikkerhetsavtaler og leverandøroppfølging innen egne fagområder. Kompetanse og sikkerhetskultur: Rådgivning, opplæring og veiledning til ledere og ansatte, basert på oppdatert fagkunnskap og relevant trussel- og risikoforståelse. Fagstøtte og myndighetsoppfølging: Faglige vurderinger og rapportering til sikkerhetsleder, samt bidrag ve",
-   "categories": [
-    "Bygg og anlegg",
-    "Andre ingeniører",
-    "Sikkerhetsrådgiver (helse, miljø og driftssikkerhet)"
-   ]
-  },
   "189a45e6-de05-4ac3-a130-f25ff03115c2": {
    "source": "nav",
    "sourceId": "189a45e6-de05-4ac3-a130-f25ff03115c2",
@@ -677,26 +659,6 @@
     "spesialsykepleier",
     "Intensivsykepleier",
     "Spesialsykepleiere"
-   ]
-  },
-  "22f02ef5-713c-4dc5-a3d5-f6a3ca8229fa": {
-   "source": "nav",
-   "sourceId": "22f02ef5-713c-4dc5-a3d5-f6a3ca8229fa",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/22f02ef5-713c-4dc5-a3d5-f6a3ca8229fa",
-   "company": "Ardoq",
-   "title": "Product Designer Intern, Summer 2027",
-   "locations": [
-    "Oslo"
-   ],
-   "deadline": "2027-01-09",
-   "rolling": false,
-   "text": "Product Designer Intern, Summer 2027 at Ardoq Please note that this is an in-person internship Monday-Friday at our Oslo offices. The Ardoq Story Ardoq is one of Norway’s most exciting scale-ups - a truly global company built out of Oslo. We are a SaaS platform that helps organizations understand, manage, and evolve their complex digital landscape. By providing a dynamic, collaborative &#34;digital twin&#34; of their business, we connect systems, people, and processes to drive better decision-making and accelerate digital transformation. Today, we help some of the world’s most complex organizations (like ExxonMobil and British Telecom) gain clarity in a changing world. We are backed by leading global tech investors, including EQT and One Peak , giving us the stability of a mature company with the speed and soul of a startup. About the Role As a Product Designer Intern at Ardoq, you will play a key role in shaping how our customers experience the next generation of business tools. This is not just about creating wireframes and mockups (though you will do plenty of that); it is about making complex systems feel simple, intuitive, and engaging. You will collaborate closely with engineers, product managers, and fellow designers to turn ideas into prototypes, test concepts with users, and bring solutions to life. Your work will directly influence how our clients, including some of Norway’s leading enterprises, interact with our platform every day. If you are curious, eager to learn, and ready to combine creativity with problem solving, this is your chance to grow as a designer while making a tangible impact on a fast scaling international product. Dates - June 14th until August 13th, with flexibility to accommodate university schedules where necessary. What you’ll do Research and Test: Work closely with your team on feature development by conducting user research and testing during project time. Grow Your Skills: Learn when to use low fidelity and high fidelity work to m",
-   "categories": [
-    "Kultur og kreative yrker",
-    "Design, grafisk arbeid og illustrasjon",
-    "industridesigner",
-    "Produktdesigner",
-    "Produkt- og klesdesignere"
    ]
   },
   "68b4878f-645b-441a-a452-aafdf07b88d0": {
@@ -1142,7 +1104,7 @@
    ],
    "deadline": "2027-01-28",
    "rolling": false,
-   "text": "Om stillingen Vi søker etter sommeransatte på Stiklestad. Guider, formidlere av håndverk og historier, barneaktivitører, kaféverter, billettselgere, formidlere med teatererfaring, renholdere, kommunikasjonsassistent og resepsjonister. Arbeidsoppgaver Guider: Vi søker utadvendte og serviceinnstilte personer som kan jobbe som guider i sommersesongen. I tillegg til omvisninger vil arbeidsoppgavene blant annet være å ta imot publikum i resepsjonen, selge billetter og informere besøkende om våre tilbud. Vi ser etter deg som har svært gode kommunikasjonsevner på norsk og engelsk. Kunnskaper i tysk og/eller fransk er en fordel. Kommunikasjonsassistent: Vi søker deg som liker å fortelle gode historier gjennom tekst, bilder og video i digitale flater. Du vil lage innhold til sosiale medier, ta bilder, filme, redigere visuelt innhold og skrive tekster som viser fram mennesker, opplevelser og stemning. Vi ser etter deg som skriver svært godt på norsk, har grunnleggende ferdigheter innen foto og video, og kan håndtere enkel redigering av både bilder og film. Du har et godt visuelt blikk, gjerne erfaring med Canva og andre relevante redigeringsverktøy, og kommuniserer godt på engelsk. Stiklastadir: Vi søker deg som vil gi publikum levende møter med vikingtiden og middelalderen – enten gjennom historisk håndverk, aktiviteter, fortellinger eller teater. Middelaldergården består av et rekonstruert langhus fra vikingtiden, et middelaldersk gjesteloft og flere mindre hus. Her inviterer vi barn og voksne inn i fortiden gjennom håndverk, lek, samtaler og små fortellerstunder. Vi ser etter deg som er trygg, utadvendt og glad i mennesker, og som har interesse for historie, formidling og håndverk. Teatererfaring eller erfaring med fortelling og muntlig formidling er en fordel. Vi ønsker også deg som har erfaring med barn, liker å skape engasjement og trives med å sette i gang lek og aktiviteter for de yngste. Kafévert i Molåna: Vi ser etter deg som er selvstendig, serviceinnstilt og ansva",
+   "text": "Om stillingen Vi søker etter sommeransatte på Stiklestad Guider, formidlere av håndverk og historier, barneaktivitører, kaféverter, billettselgere, formidlere med teatererfaring, renholdere, kommunikasjonsassistent og resepsjonister. Arbeidsperioden er fra 19. juni til 1. august. Det kan også være muligheter for arbeid både før og etter denne perioden. Alle sommeransatte må gjennomføre opplæring i forkant av sesongen. Dette er viktig for at du skal føle deg trygg i rollen din og være godt forberedt på oppgavene som venter Arbeidsoppgaver Guider: Vi søker utadvendte og serviceinnstilte personer som kan jobbe som guider i sommersesongen. I tillegg til omvisninger vil arbeidsoppgavene blant annet være å ta imot publikum i resepsjonen, selge billetter og informere besøkende om våre tilbud. Vi ser etter deg som har svært gode kommunikasjonsevner på norsk og engelsk. Kunnskaper i tysk og/eller fransk er en fordel. Kommunikasjonsassistent: Vi søker deg som liker å fortelle gode historier gjennom tekst, bilder og video i digitale flater. Du vil lage innhold til sosiale medier, ta bilder, filme, redigere visuelt innhold og skrive tekster som viser fram mennesker, opplevelser og stemning. Vi ser etter deg som skriver svært godt på norsk, har grunnleggende ferdigheter innen foto og video, og kan håndtere enkel redigering av både bilder og film. Du har et godt visuelt blikk, gjerne erfaring med Canva og andre relevante redigeringsverktøy, og kommuniserer godt på engelsk. Stiklastadir: Vi søker deg som vil gi publikum levende møter med vikingtiden og middelalderen – enten gjennom historisk håndverk, aktiviteter, fortellinger eller teater. Middelaldergården består av et rekonstruert langhus fra vikingtiden, et middelaldersk gjesteloft og flere mindre hus. Her inviterer vi barn og voksne inn i fortiden gjennom håndverk, lek, samtaler og små fortellerstunder. Vi ser etter deg som er trygg, utadvendt og glad i mennesker, og som har interesse for historie, formidling og håndverk. Tea",
    "categories": [
     "Helse og sosial",
     "Helsefagarbeider",
@@ -1158,22 +1120,22 @@
     "Utdanning",
     "Grunnskole",
     "resepsjonist",
+    "Kommunikasjonsmedarbeider",
+    "Resepsjonist",
     "Guide",
     "Formidler (kunst og kultur)",
     "Aktivitør",
     "Kafemedarbeider",
     "Billettselger",
     "Renholder",
-    "Kommunikasjonsmedarbeider",
-    "Resepsjonist",
+    "Resepsjonister (ekskl. hotell);",
     "Reiseledere og guider",
     "Andre lærere i estetiske fag",
     "Helsefagarbeidere",
     "Gatekjøkken- og kafémedarbeidere mv.",
     "Billettselgere",
     "Renholdere i virksomheter",
-    "Informasjonsrådgivere",
-    "Resepsjonister (ekskl. hotell);"
+    "Informasjonsrådgivere"
    ]
   },
   "4834e923-fcc3-4cea-8d06-fa69ae8858b8": {
@@ -1209,7 +1171,10 @@
    "categories": [
     "Helse og sosial",
     "Sykepleier",
-    "Sykepleiere"
+    "Vernepleier",
+    "personlig assistent",
+    "Sykepleiere",
+    "Vernepleiere"
    ]
   },
   "f2ef6bd7-92d1-498c-a2b1-9843b5f40ffc": {
@@ -1229,6 +1194,74 @@
     "Restaurant",
     "Servitør",
     "Servitører"
+   ]
+  },
+  "711045e0-6d9a-42b9-96b9-867efbece863": {
+   "source": "nav",
+   "sourceId": "711045e0-6d9a-42b9-96b9-867efbece863",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/711045e0-6d9a-42b9-96b9-867efbece863",
+   "company": "Sykepleiestudenter og helsefagarbeidere",
+   "title": "Pleieassistent - sommerjobb 2027",
+   "locations": [
+    "Gjettum"
+   ],
+   "deadline": "2027-02-28",
+   "rolling": false,
+   "text": "Vi søker sykepleiestudenter og helsefagarbeidere til Bærum sykehus for sommerjobb 2027 Arbeidsdagen vil være preget av oppgaver innen pleie, omsorg, pasientkontakt, servere måltider, vask av utstyr, holde orden i fellesområder, lager og skyllerom med mye mer. Vi tilsetter til mange ulike seksjoner/avdelinger. Både sengeposter og spesialavdelinger. Medisinske poster, Kirurgisk post, Ortopedisk og flere dagposter, i tillegg til Intensiv, Dialyse og andre spesialavdelinger, ansetter sommervikarer. Du kan se oversikt på seksjoner/avdelinger her: www.vestreviken.no Opplæringen og arbeidet vil være på 1 avdeling. Om du har ønske om en spesiell avdeling, ber vi om at du skriver det i søknaden din. Dette kan være med på å påvirke hvilken avdeling du skal jobbe ved. Vi tilbyr deg en lengre periode med vakter innenfor tidsrommet: uke 24 til uke 35, dette er fra St. Hans til noen uker ut i august. Det er positivt om du kan starte opplæring i god tid før oppstart av sommerferien. Du må være komfortabel med å jobbe turnus: dag, aften og natt, med arbeid hver 2. eller 3. helg. Du må kunne jobbe minimum 4 uker i sommer. Vi tilbyr arbeid tilsvarende 80-100% i perioden. Du vil få kontrakt enten i ferievikariat eller avtale som tilkallingsvikar med avtalte vakter i perioden. Vi gir deg opplæring basert på dine tidligere erfaringer som gir deg trygghet i rollen som pleieassistent hos oss. Er du medisinstudent ber jeg deg søke egen utlysning for denne gruppen, se våre hjemmesider: www.vestreviken.no/jobb Velkommen til å søke sommerjobb på Bærum sykehus! Bærum sykehus: lokal- og akuttsykehus for befolkningen i Asker og Bærum, og har ansvar for aldersmedisin​, plastikkirurgi og behandling av overvekt for hele Vestre Viken. Vi har et stort og aktivt forskningsmiljø som er nært knyttet opp til Universitetet i Oslo. ​Sykehuset ligger 20 minutter fra Oslo sentrum. Les mer om Bærum sykehus: https://www.vestreviken.no/steder/berum-sykehus/ Arbeidsoppgaver Ivareta individuelle behandlingstiltak",
+   "categories": [
+    "Helse og sosial",
+    "Andre helseyrker",
+    "Pleieassistent",
+    "Andre pleiemedarbeidere"
+   ]
+  },
+  "f299b7ca-e343-4e0e-b17f-48f9c3a2c076": {
+   "source": "nav",
+   "sourceId": "f299b7ca-e343-4e0e-b17f-48f9c3a2c076",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f299b7ca-e343-4e0e-b17f-48f9c3a2c076",
+   "company": "Søndre Land kommune Mestring og velferd",
+   "title": "Er du på jakt etter en meningsfull sommerjobb hvor du kan bidra til å gjøre en forskjell?",
+   "locations": [
+    "Hov"
+   ],
+   "deadline": "2027-06-30",
+   "rolling": false,
+   "text": "Søndre Land kommune søker engasjerte og ansvarlige sommervikarer som ønsker å bidra til et viktig og meningsfylt arbeid. Hos oss får du muligheten til å utvikle deg i et trygt og profesjonelt arbeidsmiljø, samtidig som du får verdifull erfaring innen helse- og omsorgssektoren. Er du nysgjerrig på hvordan moderne omsorgstjenester jobber med mennesker, teknologi og innovasjon – og har du lyst til å bli en del av et fagmiljø i utvikling? Da er Mestring og velferd i Søndre Land kommune stedet for deg! Nedenfor finner du en oversikt over våre tjenesteområder og kontaktpersoner. Tjenesteområder Psykisk helse og rustjeneste Arbeidsoppgavene omfatter blant annet deltakelse i og motivasjon til aktivitet, følge til avtaler, medisinutdeling, forebygging av rus og konflikter, individuelt tilrettelagt miljøterapi samt praktiske oppgaver som renhold og matlaging. Kontaktperson: Tine Hegg | E-post: TineHegg.Fredriksen&#64;sondre-land.kommune.no |Telefon: 48 18 45 54 Miljøarbeidertjenesten I miljøarbeidertjenesten møter du en variert og givende arbeidshverdag med fokus på aktivitet, mestring og god oppfølging. Vi gir helsehjelp og praktisk bistand til tjenestemottakere i ulike aldre og med varierende behov. Boligene er lokalisert i Hov- og Fall-området Kontaktpersoner: Ida Stenbråten| E-post: Ida.stenbraten&#64;sondre-land.kommune.no | Telefon: 41 34 56 82 Torjus Jøsendal | E-post: TorjusHagen.Josendal&#64;sondre-land.kommune.no | Telefon: 90 22 43 57 Omsorgsboliger - Hovlitunet Omsorgsboligene består av to avdelinger og er lokalisert på Hovlitunet. Begge avdelinger er heldøgnsbemannet og yter tjenester til tjenestemottakere med pleie- og omsorgsbehov. Kontaktpersoner: Kathrine Trøen Haugen |E-post: KathrineTroen.Haugen&#64;sondre-land.kommune.no | Telefon: 48 06 65 66 Mona Bjerke Hansen | E-post: mona.bjercke.hansen&#64;sondre-land.kommune.no | Telefon: 95 17 78 54 Hjemmebaserte tjenester - Hovlitunet Hjemmebaserte tjenester yter helsehjelp og praktisk bistand til hjemmeboende med",
+   "categories": [
+    "Helse og sosial",
+    "Andre helseyrker",
+    "Helsefagarbeider",
+    "pleiemedhjelper",
+    "Miljøarbeider",
+    "Pleieassistent",
+    "Andre pleiemedarbeidere",
+    "Helsefagarbeidere"
+   ]
+  },
+  "b7e5eb6b-5e5f-4159-a2c9-394fb93d01ac": {
+   "source": "nav",
+   "sourceId": "b7e5eb6b-5e5f-4159-a2c9-394fb93d01ac",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b7e5eb6b-5e5f-4159-a2c9-394fb93d01ac",
+   "company": "Historiske Avaldsnes",
+   "title": "Sommerjobb som guide/vert",
+   "locations": [
+    "Avaldsnes"
+   ],
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "text": "Har du en forteller i magen – eller kanskje en liten viking i deg? På Historiske Avaldsnes får du bli en del av Norges eldste kongesete og formidle tusen år med historie til besøkende fra hele verden. Vår rike kulturarv danner grunnlaget for guiding og arrangementer på Nordvegen Historiesenter, vikinggarden, i Kongsgårdruinen fra middelalderen og Olavskirken på Historiske Avaldsnes. Hvert år arrangerer vi også Vestlandets største vikingfestival! Har du interesse for historie eller kanskje teater? Bli en del av laget på en spennende arbeidsplass. Historiske Avaldsnes søker engasjerte guider, verter og kafémedarbeidere til sommersesongen 2026. Vi ser spesielt etter personer som kan jobbe i skoleferien juni-august, men vi trenger også noen guider fra mai til slutten av september. Arbeidstiden er i hovedsak dagtid og mye helg. Arbeidsoppgaver Arbeidsoppgavene er i hovedsak å ta imot gjester, ønske dem velkommen, fortelle og formidle kunnskap. Vi søker medarbeidere som er glade i mennesker, er gode formidlere og trives med å kle seg opp i historisk tidsriktige klær. Du kan gå inn i roller og være vertskap på alle våre arenaer på Historiske Avaldsnes; Nordvegen historiesenter, Vikinggarden, Olavskirken og Kongsgårdsruinen fra middelalderen. Kvalifikasjoner Kan kommunisere godt på norsk og engelsk (flere språk er et pluss). Kjennskap til regionen og historien da vi også driver turistinformasjon. Personlige egenskaper Vi ser etter engasjerte personer som: liker å møte folk og formidle historier på en levende måte trives med å jobbe i historiske omgivelser er serviceinnstilte, fleksible og tar ansvar gjerne har interesse for historie, teater eller reiseliv. Vi tilbyr En arbeidsplass der historie blir levende. Varierte arbeidsoppgaver og et godt fellesskap. Gode pensjons og forsikringsordninger. Lønnsplassering i henhold til hovedtariffavtalen. Kontaktinformasjon Monica Hausken, &#43;47 95919030 Arbeidssted Kong Augvalds veg 103 4262 AVALDSNES Nøkkelinformasjon: Arbeidsgiver:",
+   "categories": [
+    "Reiseliv og mat",
+    "Reiseliv, hotell og overnatting",
+    "Restaurant",
+    "Salg og service",
+    "Salg, butikk- og varehandel",
+    "Restaurantsjefer",
+    "Guide",
+    "Kafémedarbeider (servering)",
+    "Krovert",
+    "Reiseledere og guider",
+    "Gatekjøkken- og kafémedarbeidere mv."
    ]
   }
  }
