@@ -1,25 +1,6 @@
 {
- "cursor": "/api/v1/feed/843e37c1-72b1-4e02-9c92-e980125fc783",
+ "cursor": "/api/v1/feed/027673b0-61e9-434a-b65b-c8e8c9610dd1",
  "ads": {
-  "7291f326-1537-4185-895e-b8057375c770": {
-   "source": "nav",
-   "sourceId": "7291f326-1537-4185-895e-b8057375c770",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/7291f326-1537-4185-895e-b8057375c770",
-   "company": "Nordseter Drift Renholdsservice",
-   "title": "Intern renholder Nordseter, fleksibel extrajobb",
-   "locations": [
-    "Lillehammer"
-   ],
-   "deadline": null,
-   "rolling": true,
-   "text": "Intern renholder Til våre anlegg på Nordseter søker vi interne renholdere til fellesarealer, utleieleiligheter og hytter. Sesong og fast. Hva vi ser etter Du er kanskje faglært renholder Du har dokumenterbar erfaring fra renhold Du behersker et skandinavisk språ i skrift og tale Du har plettfri vandel Har Du i tillegg førerkort og bil er det en fordel. Arbeidsoppgaver Din arbeidsoppgave vil være løpende fast renhold på fellesarealer med støvsugning, avtørring av overflater og innvendige vinduer. I tillegg vil oppgavene suppleres med løpende renhold på våre hytter og leiligheter på Nordseter etter gjesteopphold. Du vil og inngå i vår løpende og sesongtilpassede renhold, herunder vask av utstyr, vinduesvask, opptelling og supplering samt rundvask. Vi tilbyr Ordnede lønn og arbeidsforhold etter offentlige tariffer Fleksibel jobb Fast jobb Buss 500 fra Lillehammer til døren",
-   "categories": [
-    "Salg og service",
-    "Renholdere og renovasjon",
-    "Renholder",
-    "Renholdere i bedrifter"
-   ]
-  },
   "8d3aeff3-43d5-4e09-a814-4dadc4ae3a4d": {
    "source": "nav",
    "sourceId": "8d3aeff3-43d5-4e09-a814-4dadc4ae3a4d",
@@ -799,28 +780,6 @@
     "Sykepleiere"
    ]
   },
-  "09b93a1e-e63c-4a28-8f5f-9146502353e4": {
-   "source": "nav",
-   "sourceId": "09b93a1e-e63c-4a28-8f5f-9146502353e4",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/09b93a1e-e63c-4a28-8f5f-9146502353e4",
-   "company": "Åsaheimen/Midtbygda behandlingssenter, Bergen kommune",
-   "title": "Fast helgestilling/tilkallingsvikariat og sommerjobb 2027",
-   "locations": [
-    "Ulset"
-   ],
-   "deadline": "2026-12-20",
-   "rolling": false,
-   "text": "Er du student innen sykepleie, vernepleie, medisin eller annen helsefaglig utdanning? Ønsker du relevant arbeidserfaring ved siden av studiene? Da ønsker vi deg med på laget. Ved Åsaheimen og Midtbygda behandlingssenter bygger vi framtidens helse- og omsorgstjenester. Når nye Midtbygda behandlingssenter åpner i januar 2027, blir vi et samlet behandlingssenter med 200 plasser, moderne fasiliteter og et stort tverrfaglig fagmiljø. Hos oss får du utvikle faglige ferdigheter, opparbeide verdifull klinisk erfaring og bli en del av et kompetent og inkluderende arbeidsmiljø. Du vil møte ulike pasientgrupper og få erfaring som styrker både kompetansen og tryggheten din i fremtidig yrkesutøvelse. Vi har ledige faste helgestillinger og behov for tilkallingsvikarer.Vi har årsturnus, og som fast helgeansatt arbeider du hver tredje helg, enten med langvakter på 12,5 timer eller ordinære vakter på 7,5 timer. Vi har også behov for medarbeidere i sommerferien 2027. Oppgi gjerne i søknaden hvilken stilling du er interessert i, og om du har mulighet til å arbeide i ferieperioden. Vi ligger sentralt til med gangavstand til Åsane terminal og Åsane Senter. Søknader behandles fortløpende. Arbeidsoppgaver Være delaktig i arbeidsoppgaver i avdelinger utfra kvalifikasjon og egen mestring Bidra til helhetlig pleie, omsorg og oppfølging av våre pasienter Bidra til god livskvalitet, mestring og meningsfull hverdag for våre pasienter Bidra til et godt arbeidsmiljø Være en inspirerende og god kollega Kvalifikasjoner Stillingene passer best for deg som er student ved en helserelatert utdannelse Fremmedspråklige søkere må dokumentere bestått B1 test i norsk Gyldig politiattest må fremvises Gyldig arbeids og oppholdstillatelse Beherske de vanligste dataverktøyene Personlig egnethet vektlegges og engasjement for pasientgruppen er en forutsetning Personlige egenskaper Du er raus, kompetent, åpen, pålitelig og engasjert Du har fokus på pasientene Du er fleksibel og løsningsorientert Du har et ønske om",
-   "categories": [
-    "Helse og sosial",
-    "Andre helseyrker",
-    "Helsefagarbeider",
-    "pleiemedhjelper",
-    "Sykepleierstudent",
-    "Andre pleiemedarbeidere",
-    "Helsefagarbeidere"
-   ]
-  },
   "21f55453-2f8b-477c-92ae-9d0f9748e86f": {
    "source": "nav",
    "sourceId": "21f55453-2f8b-477c-92ae-9d0f9748e86f",
@@ -1420,6 +1379,130 @@
     "spesialveterinær",
     "Veterinær farmakolog",
     "Veterinærer"
+   ]
+  },
+  "f6a493e4-3fbe-47ae-897e-509f5e9a0687": {
+   "source": "nav",
+   "sourceId": "f6a493e4-3fbe-47ae-897e-509f5e9a0687",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f6a493e4-3fbe-47ae-897e-509f5e9a0687",
+   "company": "Skatteetaten, IT",
+   "title": "Seks sommerstudenter. Ett spill. Valg som får konsekvenser.",
+   "locations": [
+    "Trondheim"
+   ],
+   "deadline": "2027-01-11",
+   "rolling": false,
+   "text": "Kan et spill gjøre ungdom bedre rustet til å kjenne igjen økonomisk kriminalitet? Og hvordan kan vi gjøre et alvorlig tema både forståelse, relevant og engasjerende? Sommeren 2027 samler vi seks studenter med ulik fagbakgrunn i Trondheim for å utvikle &#34;Penger på spill&#34;, et digitalt læringsspill der ungdom får utforske situasjoner, ta valg og oppleve konsekvensene av dem. Målet er å gjøre økonomisk kriminalitet lettere å forstå gjennom en spillopplevelse som utfordrer, engasjerer og gir rom for refleksjon. Vi setter sammen et tverrfaglig team med kompetanse innen spillutvikling, spilldesign, historiefortelling, illustrasjon og animasjon. Sammen skal dere utvikle en spillbar prototype som kan testes og demonstreres, der kreativitet, teknologi og forståelse for målgruppen møtes. Gjennom sommeren får dere bruke kompetansen deres i praksis, lære av hverandre og være med på å forme både løsningen og måten dere jobber på. Vi ser etter studenter som er nysgjerrige, liker å utforske nye ideer og motiveres av å skape noe sammen med andre. Hva blir deres rolle i teamet? Dere blir to utviklere i et tverrfaglig team på seks sommerstudenter. Sammen vil dere få en sentral rolle i å gjøre ideene til et spillbart resultat, i tett samarbeid med spilldesigner, animatør, illustratør og narrativ designer. Vi er derfor opptatt av at dere utfyller hverandre og samlet har kompetansen som trengs for å løse oppgavene i sommerprosjektet. Hvilken kompetanse trenger vi i prosjektet? Dere skal begynne å studere på 3., 4. eller 5. året av utdanning relevant for stillingen, fortrinnsvis innen IT. Dere har gode akademiske resultater, hvor resultater innen spesielt relevante fag, eller kvaliteten på arbeidsprøver, vil bli vektlagt. Vi ser for oss at dere har erfaring med webutvikling, spillutvikling eller en kombinasjon av begge. Dere liker å programmere, utforske nye løsninger og har gjerne eksperimentert med ulike språk og teknologier, avhengig av hva dere ønsker å lage. Det kan for eksemp",
+   "categories": [
+    "IT",
+    "Utvikling",
+    "dataspillutvikler",
+    "Dataspillutvikler",
+    "Nett- og multimediautviklere"
+   ]
+  },
+  "cace51b4-40e0-403f-a672-d2b3eb82d20e": {
+   "source": "nav",
+   "sourceId": "cace51b4-40e0-403f-a672-d2b3eb82d20e",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cace51b4-40e0-403f-a672-d2b3eb82d20e",
+   "company": "Skatteetaten, IT",
+   "title": "Seks sommerstudenter. Ett spill. Valg som får konsekvenser.",
+   "locations": [
+    "Trondheim"
+   ],
+   "deadline": "2027-01-11",
+   "rolling": false,
+   "text": "Kan et spill gjøre ungdom bedre rustet til å kjenne igjen økonomisk kriminalitet? Og hvordan kan vi gjøre et alvorlig tema både forståelse, relevant og engasjerende? Sommeren 2027 samler vi seks studenter med ulik fagbakgrunn i Trondheim for å utvikle &#34;Penger på spill&#34;, et digitalt læringsspill der ungdom får utforske situasjoner, ta valg og oppleve konsekvensene av dem. Målet er å gjøre økonomisk kriminalitet lettere å forstå gjennom en spillopplevelse som utfordrer, engasjerer og gir rom for refleksjon. Vi setter sammen et tverrfaglig team med kompetanse innen spillutvikling, spilldesign, historiefortelling, illustrasjon og animasjon. Sammen skal dere utvikle en spillbar prototype som kan testes og demonstreres, der kreativitet, teknologi og forståelse for målgruppen møtes. Gjennom sommeren får dere bruke kompetansen deres i praksis, lære av hverandre og være med på å forme både løsningen og måten dere jobber på. Vi ser etter studenter som er nysgjerrige, liker å utforske nye ideer og motiveres av å skape noe sammen med andre. Hva blir din rolle i teamet? Som spilldesigner vil du få en sentral rolle i sommerprosjektet, både som fagperson og som en naturlig pådriver for teamets arbeid. Du vil befinne deg i skjæringspunktet mellom idéutvikling, psykologi og teknisk gjennomføring, og bidra til å samle de ulike fagområdene rundt en felles retning. Vi ser derfor etter deg som liker å ta initiativ, skape engasjement og bidra til gode beslutninger. Du forstår også betydningen av å prioritere og avgrense gode ideer, slik at teamet sammen klarer å utvikle en spillbar prototype i løpet av sommeren. Hvilken kompetanse trenger vi i prosjektet? Vi ser etter deg som har interesse for spilldesign og gjerne har erfaring med å utvikle egne spill eller spillkonsepter. Du er opptatt av hva som gjør et spill engasjerende, hvordan spillmekanikker fungerer, og hvordan gode ideer kan omsettes til en spillbar opplevelse. Du skal begynne å studere på 3., 4. eller 5. året av utdann",
+   "categories": [
+    "IT",
+    "Utvikling",
+    "Spilldesigner",
+    "Nett- og multimediautviklere"
+   ]
+  },
+  "35898e53-5dbe-4523-bcbd-b2114030c826": {
+   "source": "nav",
+   "sourceId": "35898e53-5dbe-4523-bcbd-b2114030c826",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/35898e53-5dbe-4523-bcbd-b2114030c826",
+   "company": "Skatteetaten, IT",
+   "title": "Seks sommerstudenter. Ett spill. Valg som får konsekvenser.",
+   "locations": [
+    "Trondheim"
+   ],
+   "deadline": "2027-01-18",
+   "rolling": false,
+   "text": "Kan et spill gjøre ungdom bedre rustet til å kjenne igjen økonomisk kriminalitet? Og hvordan kan vi gjøre et alvorlig tema både forståelse, relevant og engasjerende? Sommeren 2027 samler vi seks studenter med ulik fagbakgrunn i Trondheim for å utvikle &#34;Penger på spill&#34;, et digitalt læringsspill der ungdom får utforske situasjoner, ta valg og oppleve konsekvensene av dem. Målet er å gjøre økonomisk kriminalitet lettere å forstå gjennom en spillopplevelse som utfordrer, engasjerer og gir rom for refleksjon. Vi setter sammen et tverrfaglig team med kompetanse innen spillutvikling, spilldesign, historiefortelling, illustrasjon og animasjon. Sammen skal dere utvikle en spillbar prototype som kan testes og demonstreres, der kreativitet, teknologi og forståelse for målgruppen møtes. Gjennom sommeren får dere bruke kompetansen deres i praksis, lære av hverandre og være med på å forme både løsningen og måten dere jobber på. Vi ser etter studenter som er nysgjerrige, liker å utforske nye ideer og motiveres av å skape noe sammen med andre. Hva blir din rolle i teamet? Som narrativ designer vil du få en viktig rolle i å utvikle spillets historie, karakterer, dialoger og scenarioer. Du vil samarbeide tett med spilldesigneren og resten av teamet om å utvikle et begrenset antall engasjerende scenarioer der spillerens valg får konsekvenser. Sammen med prosjektets fagpersoner skal du også bidra til at historiene er troverdige, forståelige og faglig korrekte. Hvilken kompetanse trenger vi i prosjektet? Vi ser etter deg som liker å skrive, fortelle historier og skape engasjement gjennom tekst. Kanskje studerer du kommunikasjon, journalistikk, manusforfatting, kreativ skriving eller noe helt annet som har gitt deg interesse for historiefortelling? Du skal begynne å studere på 2., 3., 4. eller 5. året av utdanning relevant for stillingen. Du har gode resultater i studiet, hvor resultater innen spesielt relevante fag, eller kvaliteten på arbeidsprøver, vil bli vektlagt. Du er opp",
+   "categories": [
+    "IT",
+    "Interaksjonsdesign",
+    "Utvikling",
+    "animatør",
+    "Grafisk designer",
+    "Spilldesigner",
+    "Animatør",
+    "Grafiske og multimediadesignere",
+    "Nett- og multimediautviklere"
+   ]
+  },
+  "dba33028-04c2-4363-8bbb-8bd54fb46f69": {
+   "source": "nav",
+   "sourceId": "dba33028-04c2-4363-8bbb-8bd54fb46f69",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dba33028-04c2-4363-8bbb-8bd54fb46f69",
+   "company": "Skatteetaten, IT",
+   "title": "Seks sommerstudenter. Ett spill. Valg som får konsekvenser.",
+   "locations": [
+    "Oslo"
+   ],
+   "deadline": "2027-01-18",
+   "rolling": false,
+   "text": "Kan et spill gjøre ungdom bedre rustet til å kjenne igjen økonomisk kriminalitet? Og hvordan kan vi gjøre et alvorlig tema både forståelse, relevant og engasjerende? Sommeren 2027 samler vi seks studenter med ulik fagbakgrunn i Trondheim for å utvikle &#34;Penger på spill&#34;, et digitalt læringsspill der ungdom får utforske situasjoner, ta valg og oppleve konsekvensene av dem. Målet er å gjøre økonomisk kriminalitet lettere å forstå gjennom en spillopplevelse som utfordrer, engasjerer og gir rom for refleksjon. Vi setter sammen et tverrfaglig team med kompetanse innen spillutvikling, spilldesign, historiefortelling, illustrasjon og animasjon. Sammen skal dere utvikle en spillbar prototype som kan testes og demonstreres, der kreativitet, teknologi og forståelse for målgruppen møtes. Gjennom sommeren får dere bruke kompetansen deres i praksis, lære av hverandre og være med på å forme både løsningen og måten dere jobber på. Vi ser etter studenter som er nysgjerrige, liker å utforske nye ideer og motiveres av å skape noe sammen med andre. Hva blir deres rolle i teamet? Dere vil samarbeide tett med spilldesigneren, utviklerne og den narrative designeren om å skape et helhetlig visuelt uttrykk som understøtter spillets historie, brukergrensesnitt og spillmekanikker. Sammen skal dere utforske kreative løsninger og finne en god balanse mellom visuelle ambisjoner, brukeropplevelse og det som lar seg gjennomføre i en spillbar prototype for mobil og nettleser på åtte uker. Hvilken kompetanse trenger vi i prosjektet? Dere blir to studenter i et tverrfaglig team på seks sommerstudenter, hvor dere sammen får ansvaret for spillets visuelle uttrykk. Vi ser etter studenter med kompetanse innen illustrasjon, animasjon eller en kombinasjon av begge. Det viktigste er at dere utfyller hverandre og samlet har kompetansen som trengs for å gi spillet liv. Du skal begynne å studere på 2., 3., 4. eller 5. året av utdanning relevant for stillingen. Du har gode resultater i studiet, hvor res",
+   "categories": [
+    "IT",
+    "Interaksjonsdesign",
+    "Kultur og kreative yrker",
+    "Kunst  og kunsthåndverk",
+    "animatør",
+    "Illustratør",
+    "Animasjonstegner",
+    "Skulptører, kunstmalere og andre billedkunstnere",
+    "Grafiske- og multimediadesignere"
+   ]
+  },
+  "28a00d1f-121b-4f03-9d23-4890919b8d7a": {
+   "source": "nav",
+   "sourceId": "28a00d1f-121b-4f03-9d23-4890919b8d7a",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/28a00d1f-121b-4f03-9d23-4890919b8d7a",
+   "company": "Medisinsk divisjon, Nyremedisinsk avdeling post S304",
+   "title": "Sommerjobb med mening – bli en del av vårt team på Nyremedisinsk sengeområde!",
+   "locations": [
+    "Lørenskog"
+   ],
+   "deadline": "2027-01-31",
+   "rolling": false,
+   "text": "Er du sykepleier eller sykepleierstudent, og på jakt etter en sommerjobb der du virkelig gjør en forskjell? Nå søker vi seks engasjerte sommervikarer i 100 % stilling til vårt faglig sterke og inkluderende team. Hos oss får du muligheten til å jobbe tett med pasienter som trenger avansert oppfølging og spesialisert behandling. Du vil bygge verdifull klinisk erfaring, utvikle faglig kompetanse og bli en del av et arbeidsmiljø preget av samarbeid, læring og engasjement. Hvorfor velge oss? ✔️ En spennende og variert arbeidshverdag innen nyremedisin ✔️ Grundig opplæring og tett oppfølging fra erfarne kollegaer ✔️ Spesialopplæring i peritonealdialyse ✔️ Et inkluderende arbeidsmiljø med høy faglig kompetanse ✔️ Verdifull erfaring som styrker din videre karriere innen helsetjenesten Hvem ser vi etter? ✔️ Autorisert sykepleier eller sykepleierstudent ✔️ Faglig nysgjerrig og motivert for å lære ✔️ Omsorgsfull og opptatt av god pasientbehandling ✔️ Trives i et aktivt miljø og samarbeider godt med andre Erfaring fra sykehus eller nyremedisin er en fordel, men ikke et krav. Ekstra gode vilkår i sommer Vi tilbyr økonomisk kompensasjon for sommervikarer som jobber hos oss i ferieperioden. Dette gir deg muligheten til å kombinere verdifull arbeidserfaring med ekstra god inntjening. Få et innblikk i arbeidshverdagen hos oss Se filmen og møt noen av medarbeiderne våre: www.ahus.no/496033/contentassets/24124f01c6c14331a540795f97568714/nyremedisinsk-avdeling.mp4 Grip sjansen til en lærerik, utviklende og meningsfull sommer på Nyremedisinsk sengeområde. Vi gleder oss til å ønske deg velkommen på laget! Aktuelle kandidater vil bli innkalt fortløpende fra medio januar. Ansettelse skjer etter søknadsfristens utløp. Arbeidsoppgaver Du vil ha en viktig rolle i behandling av pasienter med nyre sykdommer Observasjon av vitale funksjoner og gjennomføre målinger Stell og pleie Tiltak i henhold til standardisert behandlingsforløp Tiltak basert på selvstendige observasjoner og i tverrfaglig samar",
+   "categories": [
+    "Helse og sosial",
+    "Sykepleier",
+    "Sykepleiere"
+   ]
+  },
+  "eef2400a-5fef-4458-a6ab-545a162d1715": {
+   "source": "nav",
+   "sourceId": "eef2400a-5fef-4458-a6ab-545a162d1715",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/eef2400a-5fef-4458-a6ab-545a162d1715",
+   "company": "Medisinsk divisjon, Hjerte post S403",
+   "title": "Spennende sommerjobb på hjerte? Vi trenger sykepleierstudenter!",
+   "locations": [
+    "Lørenskog"
+   ],
+   "deadline": "2027-01-31",
+   "rolling": false,
+   "text": "Vi på hjerte sengepost S403 og S303 søker etter sykepleierstudenter til sommervikariat sommeren 2027. Avdeling for hjertesykdommer har ca. 320 ansatte fordelt på flere seksjoner: 2 sengeområder, hjerteovervåkning, poliklinikk, PCI-senter og pacemaker-lab. På sengepostene har vi 28 sengeplasser på rom hver. På S403 er det et dedikert arytmitun, og på S303 er det et angiografitun. Hjertemedisinsk sengepost er en avdeling som behandler pasienter med ulike hjertesykdommer, som blant annet akutt koronar syndrom, akutt/kronisk hjertesvikt og arytmier. Vi har også pre- og postoperativ oppfølging og behandling av pasienter med ACB- og/eller klaffeoperasjoner. Vi søker etter sykepleierstudenter som har lyst til å jobbe i et godt faglig og sosialt arbeidsmiljø, og som ønsker å bidra til dette. Alle søkere må kunne gå tredelt turnus. Ønskelig med oppstart tidligst mulig, men kan diskuteres. For å være aktuell, må du kunne jobbe minst 6 uker i sommer, inkludert annenhver helg. Ønskelig at du kan jobbe 100 %, men stillingsbrøk kan diskuteres. &#x1f449; Er du sykepleier eller 2. års sykepleierstudent? Vi tilbyr ekstra økonomiske fordeler for deg som vil jobbe hos oss i ferien. Dette er en unik mulighet til å tjene godt, samtidig som du får verdifull erfaring. Vi intervjuer fortløpende, så ikke nøl med å søke i dag! Arbeidsoppgaver Arbeidsdagen på hjerte sengepost består av: Overvåkning, observasjon, behandling og ivaretakelse av akutt syke hjertepasienter Sykepleie til pasienter og ivaretakelse av deres pårørende Mottak og forberedelse av pasienter som skal til blant annet angiografi/PM-innleggelse samt oppfølging med observasjoner etter prosedyrer Å være aktivt med i utforming av pasientens behandlingsplan og bidra til god pasientforløp Å samarbeide med kommunehelsetjenesten for å sikre gode utskrivelser Samarbeid på tvers av yrkesgrupper. Kvalifikasjoner Vi trenger deg som: Er sykepleierstudent med fullført sykehuspraksis Har svært gode skriftlige og muntlige språkferdigheter i",
+   "categories": [
+    "Helse og sosial",
+    "Andre helseyrker",
+    "Sykepleierstudent",
+    "Andre pleiemedarbeidere"
    ]
   }
  }

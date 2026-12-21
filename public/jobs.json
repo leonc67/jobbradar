@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:53:04.505Z",
+ "generatedAt": "2026-12-21T13:03:41.775Z",
  "sources": [
   {
    "id": "abakus",
@@ -14,7 +14,7 @@
   {
    "id": "nav",
    "ok": true,
-   "count": 63
+   "count": 67
   }
  ],
  "jobs": [
@@ -40,7 +40,7 @@
    "flags": [],
    "score": 56,
    "firstSeen": "2026-12-01T23:56:14.525Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "sticos--sommerjobb-i-sticos",
@@ -64,7 +64,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-12-09T19:00:24.191Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "statens-vegvesen--vi-soker-100-sommerstudenter-fra-nord-til-sor",
@@ -98,7 +98,7 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "statsbygg--summer-internship-2027-bruk-kunnskapen-din-til-a-lose-utford",
@@ -122,7 +122,47 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
+  },
+  {
+   "key": "skatteetaten-it--seks-sommerstudenter-ett-spill-valg-som-far-konsekvenser",
+   "company": "Skatteetaten, IT",
+   "title": "Seks sommerstudenter. Ett spill. Valg som får konsekvenser.",
+   "kind": "summer",
+   "locations": [
+    "Trondheim",
+    "Oslo"
+   ],
+   "deadline": "2027-01-11",
+   "rolling": false,
+   "fromYear": null,
+   "toYear": null,
+   "sources": [
+    {
+     "source": "nav",
+     "sourceId": "f6a493e4-3fbe-47ae-897e-509f5e9a0687",
+     "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f6a493e4-3fbe-47ae-897e-509f5e9a0687"
+    },
+    {
+     "source": "nav",
+     "sourceId": "cace51b4-40e0-403f-a672-d2b3eb82d20e",
+     "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cace51b4-40e0-403f-a672-d2b3eb82d20e"
+    },
+    {
+     "source": "nav",
+     "sourceId": "35898e53-5dbe-4523-bcbd-b2114030c826",
+     "url": "https://arbeidsplassen.nav.no/stillinger/stilling/35898e53-5dbe-4523-bcbd-b2114030c826"
+    },
+    {
+     "source": "nav",
+     "sourceId": "dba33028-04c2-4363-8bbb-8bd54fb46f69",
+     "url": "https://arbeidsplassen.nav.no/stillinger/stilling/dba33028-04c2-4363-8bbb-8bd54fb46f69"
+    }
+   ],
+   "flags": [],
+   "score": 83,
+   "firstSeen": "2026-12-21T13:03:41.775Z",
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "sparebank-1-lom-og-skjak--internship-teknologi-og-digitalisering",
@@ -148,7 +188,7 @@
    ],
    "score": 39,
    "firstSeen": "2026-12-10T20:56:31.978Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "jane-street--strategy-and-product-internship",
@@ -174,7 +214,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "jane-street--quantitative-trader-internship",
@@ -200,7 +240,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "jane-street--machine-learning-researcher-internship",
@@ -226,7 +266,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "jane-street--linux-engineer-internship",
@@ -252,7 +292,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "jane-street--hardware-engineer-fpga-asic",
@@ -278,7 +318,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "gintel-as--summer-internship-2027",
@@ -302,7 +342,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T16:42:56.908Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "autodesk--software-engineering-intern-summer-2027",
@@ -326,7 +366,7 @@
    "flags": [],
    "score": 71,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "jetbrains--jetbrains-internships",
@@ -348,7 +388,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "cisco--software-engineer-summer-internship",
@@ -372,7 +412,7 @@
    "flags": [],
    "score": 71,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "arm-norway-as--summer-internship-programs-2027",
@@ -396,7 +436,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "norconsult-digital-as--sommerjobb-innen-maskinlaering",
@@ -422,7 +462,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "norconsult-digital-as--sommerjobb-innen-teknologi-og-digitalisering",
@@ -448,7 +488,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "optio-incentives--optio-incentives-summer-internship",
@@ -472,7 +512,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "sopra-steria--sommerjobb-2027-teknologi",
@@ -499,7 +539,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   },
   {
    "key": "surplusmap--internship-data-engineer",
@@ -523,7 +563,7 @@
    "flags": [],
    "score": 56,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2026-12-20T10:53:04.505Z"
+   "lastSeen": "2026-12-21T13:03:41.775Z"
   }
  ]
 }
