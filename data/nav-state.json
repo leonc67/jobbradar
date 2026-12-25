@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/fc408123-f0c4-4d8e-bbc9-b33fa6510611",
+ "cursor": "/api/v1/feed/0956172f-96cd-452d-bfa3-90dd0d2a61fa",
  "ads": {
   "8d3aeff3-43d5-4e09-a814-4dadc4ae3a4d": {
    "source": "nav",
@@ -1703,6 +1703,26 @@
     "personlig assistent",
     "Sykepleiere",
     "Vernepleiere"
+   ]
+  },
+  "4e5df19f-0cee-4e20-b5b8-80ffa636c7d7": {
+   "source": "nav",
+   "sourceId": "4e5df19f-0cee-4e20-b5b8-80ffa636c7d7",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4e5df19f-0cee-4e20-b5b8-80ffa636c7d7",
+   "company": "Vil du ha en sommerjobb som gjør en forskjell, og som du lærer noe av?",
+   "title": "Sommerjobb i psykisk helsevern – erfaring du tar med deg videre",
+   "locations": [
+    "Kjeller",
+    "Lørenskog"
+   ],
+   "deadline": "2027-01-15",
+   "rolling": false,
+   "text": "I sommer trenger psykisk helsevern på Ahus Nordbyhagen mange nye kolleger. Du jobber i psykisk helsevern Nordbyhagen, du får opplæring og blir ivaretatt av gode kolleger, og blir en del av et team med mange dyktige fagfolk. Vi er en stor arbeidsplass med plass til mange, både sykepleiere, vernepleiere og studenter fra flere fag. Du sender én søknad, og så finner vi sammen stedet der du passer best. Dette er PHN Psykisk helsevern Nordbyhagen (PHN) holder til i det nye psykiatrisenteret på Ahus, som åpnet i 2026. Her er akuttilbudet innen psykisk helsevern samlet under ett tak. Bygget er laget for trygg behandling og gode arbeidsforhold, og du har kort vei til kolleger med mye kunnskap. Ahus er Norges største akuttsykehus. Hos oss får du se bredden i psykisk helsevern, fra akutte kriser til lengre behandlingsforløp. Finn ditt sted hos oss Når du søker, krysser du av for hvilke deler av PHN som frister mest. Ingen erfaring fra psykiatri? Det er helt i orden. Du får opplæringen du trenger. Affektiv og psykose Tre døgnenheter for personer med alvorlige affektive lidelser og psykoselidelser. Seksjonen har også poliklinikker for ECT, ketamin og TMS, så du får se moderne behandlingsformer på nært hold og du vil lære om miljøterapi, risikovurderinger og forebygging av vold og suicidalitet Sikkerhet og psykose Fem døgnenheter og et ambulerende sikkerhetsteam. Vi behandler personer med psykoselidelser, også de som har utfordringer med aggresjon og vold. Her lærer du mye om miljøterapi, risikovurdering og forebygging av vold, i et trygt og strukturert miljø. Mottak og avklaring Akuttmottaket tar imot alle som trenger øyeblikkelig hjelp ved psykisk lidelse. Enhet avklaring utreder pasienter med uavklarte eller kortvarige tilstander. Her er det tempo, variasjon og mye læring på kort tid. Arbeidsoppgaver Hva skal du gjøre? Du jobber i et tverrfaglig team med sykepleiere, vernepleiere, miljøterapeuter, psykologer og leger. Oppgavene avhenger av hvilken stilling du har: Sykepleier e",
+   "categories": [
+    "Helse og sosial",
+    "Hjemmehjelper og personlig assistent",
+    "Assistent hjemmehjelp",
+    "Hjemmehjelper"
    ]
   }
  }
