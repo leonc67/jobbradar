@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/0956172f-96cd-452d-bfa3-90dd0d2a61fa",
+ "cursor": "/api/v1/feed/2ce84e2e-cb4d-4cc9-bd8d-b999a8f62132",
  "ads": {
   "8d3aeff3-43d5-4e09-a814-4dadc4ae3a4d": {
    "source": "nav",
@@ -1724,6 +1724,20 @@
     "Assistent hjemmehjelp",
     "Hjemmehjelper"
    ]
+  },
+  "c39d05b5-5791-437e-8601-58f54fbb3ef4": {
+   "source": "nav",
+   "sourceId": "c39d05b5-5791-437e-8601-58f54fbb3ef4",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/c39d05b5-5791-437e-8601-58f54fbb3ef4",
+   "company": "Sweco Norge",
+   "title": "Sommerstudent elektro – Bergen Sommeren 2027",
+   "locations": [
+    "Bergen"
+   ],
+   "deadline": "2027-02-01",
+   "rolling": false,
+   "text": "Hvordan planlegger vi de elektriske løsningene som får et bygg til å fungere – eller bidrar til trygg og effektiv transport? Hos Sweco får du bruke det du har lært i studiene til å finne svarene, sammen med erfarne rådgivere og andre sommerstudenter. Vi søker deg som er nysgjerrig på elektro og vil lære mer om rådgivning og prosjektering. Hos oss kan du få bidra til løsninger for bygg, anlegg og samferdsel – og oppleve hvordan faget ditt spiller sammen med andre fag for å skape et bedre samfunn. Bli kjent med elektro i Sweco På Sweco-kontoret i Bergen er vi over 400 samfunnsbyggere som samarbeider på tvers av fag. Du blir en del av et fagmiljø med over 40 kolleger innen elektrofagene, og får mulighet til å lære av rådgivere med ulik erfaring og kompetanse. Som sommerstudent får du oppgaver som utfordrer deg, med støtte og veiledning fra kollegene dine. Vi forventer ikke at du kan alt fra første dag. Det viktigste er at du er nysgjerrig, stiller spørsmål og har lyst til å lære. Dette kan du få jobbe med Arbeidsoppgavene vil variere etter hvilke prosjekter vi jobber med, men kan blant annet omfatte: Bistand med rådgivning og prosjektering av elektrotekniske installasjoner i bygg, anlegg eller samferdselsprosjekter Enklere beregninger, tekniske beskrivelser og annen prosjektdokumentasjon Bruk av digitale prosjekteringsverktøy og 3D-modellering Samarbeid med elektrorådgivere og kolleger fra andre fagområder Du får innblikk i hvordan elektriske anlegg planlegges, og hvordan gode løsninger utvikles i samarbeid med både kolleger og kunder. Hvem ser vi etter? Vi ser etter deg som: Går i andre studieår på bachelorstudie eller fjerde studieår på masternivå innen elektro, energi og miljø, elkraft eller en lignende relevant utdanning Er interessert i elektrotekniske løsninger for bygg, anlegg eller samferdsel Er nysgjerrig på digitale verktøy og bærekraftige løsninger Behersker et skandinavisk språk og engelsk, både muntlig og skriftlig Har du fagbrev som elektriker eller annen",
+   "categories": []
   }
  }
 }
