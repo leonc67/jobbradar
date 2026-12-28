@@ -1,5 +1,5 @@
 {
- "cursor": "/api/v1/feed/481f5433-647e-49c2-9862-2766bc16bb73",
+ "cursor": "/api/v1/feed/b0386883-7e39-434b-97c4-fd9fe8f29e6a",
  "ads": {
   "8d3aeff3-43d5-4e09-a814-4dadc4ae3a4d": {
    "source": "nav",
@@ -1720,9 +1720,19 @@
    "text": "I sommer trenger psykisk helsevern på Ahus Nordbyhagen mange nye kolleger. Du jobber i psykisk helsevern Nordbyhagen, du får opplæring og blir ivaretatt av gode kolleger, og blir en del av et team med mange dyktige fagfolk. Vi er en stor arbeidsplass med plass til mange, både sykepleiere, vernepleiere og studenter fra flere fag. Du sender én søknad, og så finner vi sammen stedet der du passer best. Dette er PHN Psykisk helsevern Nordbyhagen (PHN) holder til i det nye psykiatrisenteret på Ahus, som åpnet i 2026. Her er akuttilbudet innen psykisk helsevern samlet under ett tak. Bygget er laget for trygg behandling og gode arbeidsforhold, og du har kort vei til kolleger med mye kunnskap. Ahus er Norges største akuttsykehus. Hos oss får du se bredden i psykisk helsevern, fra akutte kriser til lengre behandlingsforløp. Finn ditt sted hos oss Når du søker, krysser du av for hvilke deler av PHN som frister mest. Ingen erfaring fra psykiatri? Det er helt i orden. Du får opplæringen du trenger. Affektiv og psykose Tre døgnenheter for personer med alvorlige affektive lidelser og psykoselidelser. Seksjonen har også poliklinikker for ECT, ketamin og TMS, så du får se moderne behandlingsformer på nært hold og du vil lære om miljøterapi, risikovurderinger og forebygging av vold og suicidalitet Sikkerhet og psykose Fem døgnenheter og et ambulerende sikkerhetsteam. Vi behandler personer med psykoselidelser, også de som har utfordringer med aggresjon og vold. Her lærer du mye om miljøterapi, risikovurdering og forebygging av vold, i et trygt og strukturert miljø. Mottak og avklaring Akuttmottaket tar imot alle som trenger øyeblikkelig hjelp ved psykisk lidelse. Enhet avklaring utreder pasienter med uavklarte eller kortvarige tilstander. Her er det tempo, variasjon og mye læring på kort tid. Arbeidsoppgaver Hva skal du gjøre? Du jobber i et tverrfaglig team med sykepleiere, vernepleiere, miljøterapeuter, psykologer og leger. Oppgavene avhenger av hvilken stilling du har: Sykepleier e",
    "categories": [
     "Helse og sosial",
-    "Hjemmehjelper og personlig assistent",
-    "Assistent hjemmehjelp",
-    "Hjemmehjelper"
+    "Sykepleier",
+    "Vernepleier",
+    "Andre helseyrker",
+    "Miljøarbeidere",
+    "sosialomsorgsarbeider",
+    "Sykepleierstudent",
+    "Vernepleierstudent",
+    "Miljøterapeut",
+    "Sosionom",
+    "Sykepleiere",
+    "Vernepleiere",
+    "Andre pleiemedarbeidere",
+    "Miljøarbeidere innen sosiale fagfelt"
    ]
   },
   "c39d05b5-5791-437e-8601-58f54fbb3ef4": {
@@ -1737,7 +1747,221 @@
    "deadline": "2027-02-01",
    "rolling": false,
    "text": "Hvordan planlegger vi de elektriske løsningene som får et bygg til å fungere – eller bidrar til trygg og effektiv transport? Hos Sweco får du bruke det du har lært i studiene til å finne svarene, sammen med erfarne rådgivere og andre sommerstudenter. Vi søker deg som er nysgjerrig på elektro og vil lære mer om rådgivning og prosjektering. Hos oss kan du få bidra til løsninger for bygg, anlegg og samferdsel – og oppleve hvordan faget ditt spiller sammen med andre fag for å skape et bedre samfunn. Bli kjent med elektro i Sweco På Sweco-kontoret i Bergen er vi over 400 samfunnsbyggere som samarbeider på tvers av fag. Du blir en del av et fagmiljø med over 40 kolleger innen elektrofagene, og får mulighet til å lære av rådgivere med ulik erfaring og kompetanse. Som sommerstudent får du oppgaver som utfordrer deg, med støtte og veiledning fra kollegene dine. Vi forventer ikke at du kan alt fra første dag. Det viktigste er at du er nysgjerrig, stiller spørsmål og har lyst til å lære. Dette kan du få jobbe med Arbeidsoppgavene vil variere etter hvilke prosjekter vi jobber med, men kan blant annet omfatte: Bistand med rådgivning og prosjektering av elektrotekniske installasjoner i bygg, anlegg eller samferdselsprosjekter Enklere beregninger, tekniske beskrivelser og annen prosjektdokumentasjon Bruk av digitale prosjekteringsverktøy og 3D-modellering Samarbeid med elektrorådgivere og kolleger fra andre fagområder Du får innblikk i hvordan elektriske anlegg planlegges, og hvordan gode løsninger utvikles i samarbeid med både kolleger og kunder. Hvem ser vi etter? Vi ser etter deg som: Går i andre studieår på bachelorstudie eller fjerde studieår på masternivå innen elektro, energi og miljø, elkraft eller en lignende relevant utdanning Er interessert i elektrotekniske løsninger for bygg, anlegg eller samferdsel Er nysgjerrig på digitale verktøy og bærekraftige løsninger Behersker et skandinavisk språk og engelsk, både muntlig og skriftlig Har du fagbrev som elektriker eller annen",
+   "categories": [
+    "Industri og produksjon",
+    "Elektro/elektronikk",
+    "strømforsyningsingeniør",
+    "Elektroingeniør",
+    "Energiingeniør",
+    "Elkraftingeniør",
+    "Elektronikkingeniører",
+    "Elkraftingeniører"
+   ]
+  },
+  "ad679b63-efb3-4c34-a4d8-0c2a7e9a2210": {
+   "source": "nav",
+   "sourceId": "ad679b63-efb3-4c34-a4d8-0c2a7e9a2210",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ad679b63-efb3-4c34-a4d8-0c2a7e9a2210",
+   "company": "NAVTOR",
+   "title": "Ønsker du en relevant sommerjobb i et globalt selskap med hovedkontor i Egersund?",
+   "locations": [
+    "Egersund"
+   ],
+   "deadline": "2027-02-14",
+   "rolling": false,
+   "text": "NAVTOR er et maritimt teknologiselskap som har etablert seg som verdensledende innen e-navigasjon- og performance segmentet i den maritime bransjen . NAVTOR sin visjon er å lede utviklingen av innovative og smarte løsninger for en bærekraftig, maritim fremtid. Våre produkter og tjenester gjør livet enklere for navigatørene ombord og for administrasjonen på land, slik at man kan sikre en trygg og effektiv reise. Rundt 18 000 skip seiler nå med våre løsninger ombord. NAVTOR har i dag over 450 ansatte, og hovedkontoret vårt ligger i Egersund. I tillegg har vi kontorer i Sverige, Danmark, UK, Tyskland, Polen, Hellas, USA, Japan, Singapore, Tyrkia, Dubai og India. Er du intressert i en utfordrende og givende sommerjobb? Vi har flere interessante muligheter for deg! Les mer om stillingene nedenfor: Marketing Bli med og markedsfør verdensledende teknologi! Ønsker du verdifull erfaring innen internasjonal markedsføring? NAVTOR er verdens største aktør innen sitt felt – og vi brenner for å vise verden hvorfor! Fra vårt hovedkontor i Egersund promoterer vi NAVTOR globalt, og nå har du muligheten til å blien del av vårt internasjonale markedsføringsteam. Som en del av teamet vårt vil du få bidra til å utvikle kommunikasjon og markedsmateriell som styrker NAVTORs ledende posisjon i markedet. Du vil få jobbe med varierte oppgaver som innholdsproduksjon til nettside, nyhetsbrev og sosiale medier, samt utvikling av salgsmateriell. Vil du bidra i en spennende bransje som jobber for en grønnere og mer bærekraftig shipping-fremtid? Dette er en unik mulighet til å lære, skape og bidra, samtidig som du får et innblikk i en global industri i vekst. Vi ser etter deg som er kreativ, har sans for design og digital markedsføring – og som behersker engelsk godt. Stillingen passer for deg som har startet på høyere, relevant utdanning innen markedsføring, kommunikasjon eller design. Kvalitet Er du strukturert, detaljorientert og interessert i å lære mer om kvalitetsstyring i et internasjonalt ",
+   "categories": [
+    "Salg og service",
+    "Markedsføring og reklame",
+    "markedsføringskonsulent",
+    "Marketingkonsulent",
+    "Reklame- og markedsføringsrådgivere"
+   ]
+  },
+  "a12e9702-49e6-46de-91a0-63a47466fb53": {
+   "source": "nav",
+   "sourceId": "a12e9702-49e6-46de-91a0-63a47466fb53",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a12e9702-49e6-46de-91a0-63a47466fb53",
+   "company": "Legevaktstjenester, Hamar kommune",
+   "title": "Klar for en sommerjobb med puls?",
+   "locations": [
+    "Ottestad"
+   ],
+   "deadline": "2027-03-31",
+   "rolling": false,
+   "text": "Vil du ha en sommerjobb som byr på både spenning, utfordringer og verdifull erfaring? Da kan Hedmarken legevakt være stedet for deg! Hos oss vet du aldri helt hva arbeidsdagen bringer. Noen dager er hektiske, andre er roligere, men én ting er sikkert: Du blir en del av et viktig fellesskap der vi samarbeider om å gi trygghet og god helsehjelp til mennesker som trenger oss. Vi ser etter en engasjerte ferievikarer som ønsker å bruke sommeren på noe meningsfylt, utvikle seg faglig og bli en del av et inkluderende og dyktig team. Bli kjent med oss Hedmarken legevakt er en interkommunal legevakt for Hamar, Stange, Løten og søndre del av Ringsaker. Vi dekker et befolkningsgrunnlag på rundt 87 000 innbyggere og holder til i Tunbekkvegen 8 i Ottestad. Hos oss møter du en variert arbeidshverdag, et sterkt fagmiljø og gode kollegaer som spiller hverandre gode. Vi samarbeider tett med andre helsetjenester og nødetater for å sikre god og trygg pasientbehandling. Hva kan du glede deg til Som ferievikar hos oss blir du en del av et team med sykepleiere og leger, der samarbeid, faglige vurderinger og god pasientbehandling står i sentrum. Du får bidra i pasientrettet arbeid, avhengig av dine kvalifikasjoner kan du få oppgaver knyttet til hastegradsvurdering og prioritering av pasienter etter anerkjente prinsipper. Vi tilpasser arbeidsoppgavene til din kompetanse og erfaring, slik at du får mulighet til å bruke det du kan, samtidig som du får utvikle deg videre. Hvem håper vi å få med på laget? Vi ser etter deg som er faglig nysgjerrig , engasjert og trives med en arbeidshverdag der ting kan skje raskt. Du liker å samarbeide med andre, ta ansvar og møter både pasienter og kollegaer med respekt og omtanke. Du har god arbeidskapasitet, bidrar med positiv energi og ønsker å være en del av et arbeidsmiljø der vi hjelper og støtter hverandre. Praktisk informasjon Sommerferieperioden vår strekker seg fra u ke 25 til og med uke 33. Vi tilbyr ferievikariater i ulike stillingsstørrelser, og ",
+   "categories": [
+    "Helse og sosial",
+    "Sykepleier",
+    "spesialsykepleier",
+    "Spesialsykepleier",
+    "Sykepleiere",
+    "Spesialsykepleiere"
+   ]
+  },
+  "3fc18743-dcc3-419d-b7b9-9055682a66df": {
+   "source": "nav",
+   "sourceId": "3fc18743-dcc3-419d-b7b9-9055682a66df",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/3fc18743-dcc3-419d-b7b9-9055682a66df",
+   "company": "Helse og omsorg, Eigersund kommune",
+   "title": "Sommerjobb innen helse og omsorg",
+   "locations": [
+    "Egersund"
+   ],
+   "deadline": "2026-12-28",
+   "rolling": false,
+   "text": "Vil du gjøre en forskjell i sommer? Eigersund kommune søker engasjerte sommervikarer til våre helse- og omsorgstjenester sommeren 2027. Hos oss får du verdifull arbeidserfaring, meningsfulle arbeidsoppgaver og muligheten til å bidra til gode tjenester for innbyggerne våre. Gå inn i annonsen for å se nærmere hva slags muligheter vi har! :) Arbeidsoppgaver Vi har behov for sommervikarer i hovedferieperioden fra 21. juni til 15. august. Vi oppfordrer også deg som kan jobbe før og/eller etter denne perioden, til å søke, da vi ofte har behov for vikarer også da. Søkere som kan arbeide fire uker eller mer, og gjerne gjennom hele ferieperioden, vil bli prioritert. Dersom du har en arbeidsavtale tilknyttet en avdeling, og/eller har avtale om stipend, trenger du ikke å søke, men kontakter din leder direkte. Vi har ledige sommervikariater innen: Heldøgnstjenester Kjerjaneset bo- og servicesenter Lagård bo- og servicesenter Lundeåne bo- og servicesenter Lagård sjukeheim, avdeling 3 ABC Helsefremmende og forebyggende tjenester Hjemmetjenesten (team 1, 2 og 3) Korttids- og rehabiliteringsavdelingen 2 Vest Egersund kommunale legesenter, erfaring fra arbeid ved legekontor er ønskelig Dalane interkommunale legevakt - Vi søker sykepleiere/paramedisinere. Søkere må ha gjennomført kurs i akuttmedisin fra Helsedirektoratet (nettkurs og 2 dagers oppmøtekurs), samt kurs i volds- og overgrepshåndtering (nettkurs). Minimum to års arbeidserfaring etter fullført utdanning er en fordel. Legevakten dekker ca. 22000 innbyggere i Egersund, Sokndal og Bjerkreim på kveld, natt og helgHar du spørsmål om kvalifikasjoner eller arbeidet, kontakt leder Sturla Rydningen, tlf 41205236 Miljøtjeneste Slettebø 1, 2 og 3 Hestnes bofellesskap Lysbuen aktivitetssenter/Langevann Sentrum/Blåsenborg Avlastningsboligen Mestringsenheten (Rus og psykisk helse) Kvalifikasjoner Vi ønsker å høre fra deg, enten du: Har interesse for å arbeide med mennesker Er elev eller student Sykepleier, vernepleier, medisinstudent, h",
+   "categories": [
+    "Helse og sosial",
+    "Leder innenfor helsetjenester",
+    "Fagleder helse- og omsorg",
+    "Ledere av helsetjenester"
+   ]
+  },
+  "1e7f2837-6cb3-4654-a04d-f1234253cf17": {
+   "source": "nav",
+   "sourceId": "1e7f2837-6cb3-4654-a04d-f1234253cf17",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/1e7f2837-6cb3-4654-a04d-f1234253cf17",
+   "company": "Ecura Bo og Habilitering",
+   "title": "Sommerjobb og tilkallingsvikar",
+   "locations": [
+    "Hamar",
+    "Brumunddal"
+   ],
+   "deadline": null,
+   "rolling": true,
+   "text": "Bli en del av vårt #EcuraTeam i region Innlandet. Som sommervikar eller tilkallingsvikar i Ecura Bo og Habilitering, blir du en del av et omsorgstilbud der individuell tilrettelegging, trygghet og faglig oppfølging står i sentrum. Du bidrar til at mennesker med ulike hjelpebehov får en trygg og meningsfull hverdag gjennom praktisk bistand, gode samtaler og positive opplevelser. Vi legger stor vekt på personlig egnethet og verdsetter deg som møter andre med trygghet, respekt og varme. Er du motivert for å jobbe med mennesker med sammensatte behov og ønsker å bidra til mestring? Da vil vi gjerne høre fra deg! Ledige stillinger Sommervikariat i perioden 01. juni til 15. august 2027. Som sommervikar får du forutsigbare arbeidsperioder i enten ordinær turnus eller medleverturnus. Medleverturnus innebærer lengre sammenhengende arbeidsperioder, etterfulgt av lengre friperioder. Tilkallingsvikar med mulighet for arbeid både før og etter sommeren. Som tilkallingsvikar har du fleksible arbeidsmuligheter med strøvakter ved fravær, samt mulighet for medlevervakter og nattevakter. Vi tilbyr Varierte og meningsfulle arbeidsoppgaver Mulighet til å opparbeide deg erfaring og utvikle din faglige kompetanse Lønn etter avtale Et godt arbeidsmiljø med engasjerte kollegaer Vi ser etter deg som Har bachelor eller fagbrev innen helse- eller sosialfag, eller er ufaglært, men har erfaring med eller interesse for arbeid innen helse- og omsorgssektoren. Behersker norsk godt, både muntlig og skriftlig (minimum B2-nivå) Har god digital kompetanse og kan lese, journalføre og dokumentere i henhold til krav i elektronisk pasientjournal (EPJ), samt benytte digitale avviks- og opplæringssystemer Har førerkort klasse B. Politiattest uten merknader må fremlegges ved tiltredelse. Vår rekrutteringsprosess Vi starter gjennomgangen av søknader 8. januar, og intervjuer gjennomføres i uke 2 og 3. Lurer du på hva som skjer etter at du har sendt inn søknaden? ✨ Les mer om hvordan rekrutteringen foregår hos os",
+   "categories": [
+    "Helse og sosial",
+    "Helsefagarbeider",
+    "Andre helseyrker",
+    "Vernepleier",
+    "Sykepleier",
+    "sykepleier",
+    "Pleieassistent",
+    "Helsefagarbeidere",
+    "Andre pleiemedarbeidere",
+    "Vernepleiere",
+    "Sykepleiere"
+   ]
+  },
+  "864b41af-9d71-40eb-a9c1-57a56c2b3b3c": {
+   "source": "nav",
+   "sourceId": "864b41af-9d71-40eb-a9c1-57a56c2b3b3c",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/864b41af-9d71-40eb-a9c1-57a56c2b3b3c",
+   "company": "Ecura Bo og Habilitering",
+   "title": "Sommerjobb og tilkallingsvikar",
+   "locations": [
+    "Gjøvik",
+    "Raufoss",
+    "Lena"
+   ],
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "text": "Bli en del av vårt #EcuraTeam i region Innlandet. Som sommervikar eller tilkallingsvikar i Ecura Bo og Habilitering, blir du en del av et omsorgstilbud der individuell tilrettelegging, trygghet og faglig oppfølging står i sentrum. Du bidrar til at mennesker med ulike hjelpebehov får en trygg og meningsfull hverdag gjennom praktisk bistand, gode samtaler og positive opplevelser. Vi legger stor vekt på personlig egnethet og verdsetter deg som møter andre med trygghet, respekt og varme. Er du motivert for å jobbe med mennesker med sammensatte behov og ønsker å bidra til mestring? Da vil vi gjerne høre fra deg! Ledige stillinger Sommervikariat i perioden 01. juni til 15. august 2027. Som sommervikar får du forutsigbare arbeidsperioder i enten ordinær turnus eller medleverturnus. Medleverturnus innebærer lengre sammenhengende arbeidsperioder, etterfulgt av lengre friperioder. Tilkallingsvikar med mulighet for arbeid både før og etter sommeren. Som tilkallingsvikar har du fleksible arbeidsmuligheter med strøvakter ved fravær, samt mulighet for medlevervakter og nattevakter. Vi tilbyr Varierte og meningsfulle arbeidsoppgaver Mulighet til å opparbeide deg erfaring og utvikle din faglige kompetanse Lønn etter avtale Et godt arbeidsmiljø med engasjerte kollegaer Vi ser etter deg som Har bachelor eller fagbrev innen helse- eller sosialfag, eller er ufaglært, men har erfaring med eller interesse for arbeid innen helse- og omsorgssektoren. Behersker norsk godt, både muntlig og skriftlig (minimum B2-nivå) Har god digital kompetanse og kan lese, journalføre og dokumentere i henhold til krav i elektronisk pasientjournal (EPJ), samt benytte digitale avviks- og opplæringssystemer Har førerkort klasse B. Politiattest uten merknader må fremlegges ved tiltredelse. Vår rekrutteringsprosess Vi starter gjennomgangen av søknader 8. januar, og intervjuer gjennomføres i uke 2 og 3. Lurer du på hva som skjer etter at du har sendt inn søknaden? ✨ Les mer om hvordan rekrutteringen foregår hos os",
+   "categories": [
+    "Helse og sosial",
+    "Helsefagarbeider",
+    "pleiemedhjelper",
+    "Helsefagarbeidere"
+   ]
+  },
+  "517bad0c-8986-43ca-9f4e-de3a4e7672dc": {
+   "source": "nav",
+   "sourceId": "517bad0c-8986-43ca-9f4e-de3a4e7672dc",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/517bad0c-8986-43ca-9f4e-de3a4e7672dc",
+   "company": "Ecura Bo og Habilitering",
+   "title": "Sommerjobb og tilkallingsvikar",
+   "locations": [
+    "Hosle",
+    "Asker",
+    "Gran"
+   ],
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "text": "Bli en del av vårt #EcuraTeam i region Innlandet. Som sommervikar eller tilkallingsvikar i Ecura Bo og Habilitering, blir du en del av et omsorgstilbud der individuell tilrettelegging, trygghet og faglig oppfølging står i sentrum. Du bidrar til at mennesker med ulike hjelpebehov får en trygg og meningsfull hverdag gjennom praktisk bistand, gode samtaler og positive opplevelser. Vi legger stor vekt på personlig egnethet og verdsetter deg som møter andre med trygghet, respekt og varme. Er du motivert for å jobbe med mennesker med sammensatte behov og ønsker å bidra til mestring? Da vil vi gjerne høre fra deg! Ledige stillinger Sommervikariat i perioden 01. juni til 15. august 2027. Som sommervikar får du forutsigbare arbeidsperioder i enten ordinær turnus eller medleverturnus. Medleverturnus innebærer lengre sammenhengende arbeidsperioder, etterfulgt av lengre friperioder. Tilkallingsvikar med mulighet for arbeid både før og etter sommeren. Som tilkallingsvikar har du fleksible arbeidsmuligheter med strøvakter ved fravær, samt mulighet for medlevervakter og nattevakter. Vi tilbyr Varierte og meningsfulle arbeidsoppgaver Mulighet til å opparbeide deg erfaring og utvikle din faglige kompetanse Lønn etter avtale Et godt arbeidsmiljø med engasjerte kollegaer Vi ser etter deg som Har bachelor eller fagbrev innen helse- eller sosialfag, eller er ufaglært, men har erfaring med eller interesse for arbeid innen helse- og omsorgssektoren. Behersker norsk godt, både muntlig og skriftlig (minimum B2-nivå) Har god digital kompetanse og kan lese, journalføre og dokumentere i henhold til krav i elektronisk pasientjournal (EPJ), samt benytte digitale avviks- og opplæringssystemer Har førerkort klasse B. Politiattest uten merknader må fremlegges ved tiltredelse. Vår rekrutteringsprosess Vi starter gjennomgangen av søknader 8. januar, og intervjuer gjennomføres i uke 2 og 3. Lurer du på hva som skjer etter at du har sendt inn søknaden? ✨ Les mer om hvordan rekrutteringen foregår hos os",
+   "categories": [
+    "Helse og sosial",
+    "Miljøarbeidere",
+    "Helsefagarbeider",
+    "Andre helseyrker",
+    "pleiemedhjelper",
+    "Miljøterapeut",
+    "Sosionom",
+    "Pleieassistent",
+    "Miljøarbeidere innen sosiale fagfelt",
+    "Helsefagarbeidere",
+    "Andre pleiemedarbeidere"
+   ]
+  },
+  "064a80f0-091a-4fe0-b9a6-7eefcf61470b": {
+   "source": "nav",
+   "sourceId": "064a80f0-091a-4fe0-b9a6-7eefcf61470b",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/064a80f0-091a-4fe0-b9a6-7eefcf61470b",
+   "company": "Klinikk psykisk helse og avhengighet, Rus- og avhengighetsbehandling voksen, Oslo universitetssykehus HF",
+   "title": "Sykepleier – spennende sommerjobb innen rus- og avhengighetsbehandling",
+   "locations": [
+    "Oslo"
+   ],
+   "deadline": "2027-02-28",
+   "rolling": false,
+   "text": "Seksjon rus- og avhengighetsbehandling voksen søker sykepleiere som ønsker en spennende, variert og meningsfull sommerjobb ved Behandlingsenhet 1 og 2. Hos oss blir du en del av et engasjert og inkluderende fagmiljø, der vi jobber tverrfaglig for å gi pasientene best mulig behandling. Vi legger vekt på godt samarbeid, faglig utvikling og et positivt arbeidsmiljø der vi støtter og lærer av hverandre. Vi ser etter deg som tar initiativ og trives med både selvstendig arbeid og samarbeid i team. Du er god på å bygge relasjoner, møter mennesker med respekt og ønsker å bidra til en trygg og meningsfull hverdag for både pasienter og kolleger. Om oss Avdeling rus- og avhengighetsbehandling ved Klinikk psykisk helse og avhengighet har ansvar for tverrfaglig spesialisert rusbehandling (TSB) for Oslos innbyggere og er landets største avdeling innen fagfeltet. Rus- og avhengighetsmedisin er et fagområde i stadig utvikling. Seksjon rus- og avhengighetsbehandling voksen tilbyr et variert og helhetlig behandlingstilbud til voksne med rusmiddelavhengighet. Ved våre to behandlingsenheter tilbyr vi døgnbehandling i et tverrfaglig miljø bestående av leger, sykepleiere, vernepleiere, helsefagarbeidere, psykologer og sosionomer. Fysisk aktivitet er også en viktig del av behandlingstilbudet vårt. Sommervikariatene innebærer arbeid på dag, kveld og natt. Hvem ser vi etter? Hos oss møter du pasienter med sammensatte utfordringer knyttet til rus og avhengighet, psykisk og somatisk helse samt sosiale forhold. Dette gir en variert og lærerik arbeidshverdag med spennende sykepleiefaglige utfordringer. Vi ønsker at du er faglig nysgjerrig, strukturert og opptatt av å gi god og helhetlig pasientbehandling. Du har forståelse for betydningen av god dokumentasjon og ønsker å utvikle din sykepleiefaglige kompetanse. Du bør også være fleksibel og trives i en organisasjon i stadig utvikling, der endringer og nye utfordringer er en naturlig del av arbeidshverdagen. Har du lyst til å bli en del av laget",
+   "categories": [
+    "Helse og sosial",
+    "Sykepleier",
+    "Sykepleiere"
+   ]
+  },
+  "5eb309e5-b5ce-4198-ba35-9e2b9b36c62a": {
+   "source": "nav",
+   "sourceId": "5eb309e5-b5ce-4198-ba35-9e2b9b36c62a",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/5eb309e5-b5ce-4198-ba35-9e2b9b36c62a",
+   "company": "Klinikk psykisk helse og avhengighet, Rus- og avhengighetsbehandling voksen, Oslo universitetssykehus HF",
+   "title": "Helsefagarbeider – spennende sommerjobb innen rus- og avhengighetsbehandling",
+   "locations": [
+    "Oslo"
+   ],
+   "deadline": "2027-02-28",
+   "rolling": false,
+   "text": "Seksjon rus- og avhengighetsbehandling voksen søker engasjerte helsefagarbeidere som ønsker en spennende, variert og meningsfull sommerjobb ved Behandlingsenhet 1 og 2. Hos oss blir du en del av et engasjert og inkluderende fagmiljø, der vi jobber tverrfaglig for å gi pasientene best mulig behandling. Vi legger vekt på godt samarbeid, faglig utvikling og et positivt arbeidsmiljø der vi støtter og lærer av hverandre. Vi ser etter deg som tar initiativ og trives med både selvstendig arbeid og samarbeid i team. Du er god på å bygge relasjoner, møter mennesker med respekt og ønsker å bidra til en trygg og meningsfull hverdag for både pasienter og kolleger. Om oss Avdeling rus- og avhengighetsbehandling ved Klinikk psykisk helse og avhengighet har ansvar for tverrfaglig spesialisert rusbehandling (TSB) for Oslos innbyggere og er landets største avdeling innen fagfeltet. Rus- og avhengighetsmedisin er et fagområde i stadig utvikling. Seksjon rus- og avhengighetsbehandling voksen tilbyr et variert og helhetlig behandlingstilbud til voksne med rusmiddelavhengighet. Ved våre to behandlingsenheter tilbyr vi døgnbehandling i et tverrfaglig miljø bestående av leger, sykepleiere, vernepleiere, helsefagarbeidere, psykologer og sosionomer. Fysisk aktivitet er også en viktig del av behandlingstilbudet vårt. Sommervikariatene innebærer arbeid på dag, kveld og natt. Hvem ser vi etter? Hos oss møter du pasienter med sammensatte utfordringer knyttet til rus og avhengighet, psykisk og somatisk helse samt sosiale forhold. Dette gir en variert og lærerik arbeidshverdag med spennende faglige utfordringer for deg som helsefagarbeider. Vi ønsker at du er faglig nysgjerrig, strukturert og opptatt av å gi god og helhetlig pasientbehandling. Du har forståelse for betydningen av god dokumentasjon og ønsker å videreutvikle din kompetanse som helsefagarbeider. Du bør også være fleksibel og trives i en organisasjon i stadig utvikling, der endringer og nye utfordringer er en naturlig del av arbeidsh",
+   "categories": [
+    "Helse og sosial",
+    "Helsefagarbeider",
+    "Helsefagarbeidere"
+   ]
+  },
+  "b9698d9a-dadc-4e8d-99fb-2428a2940b8d": {
+   "source": "nav",
+   "sourceId": "b9698d9a-dadc-4e8d-99fb-2428a2940b8d",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b9698d9a-dadc-4e8d-99fb-2428a2940b8d",
+   "company": "Klinikk psykisk helse og avhengighet, Oslo universitetssykehus HF",
+   "title": "Vernepleier – spennende sommerjobb innen rus- og avhengighetsbehandling voksen",
+   "locations": [
+    "Oslo"
+   ],
+   "deadline": "2027-02-28",
+   "rolling": false,
+   "text": "Seksjon rus- og avhengighetsbehandling voksen søker engasjerte vernepleiere som ønsker en spennende, variert og meningsfull sommerjobb ved Behandlingsenhet 1 og 2. Hos oss blir du en del av et engasjert og inkluderende fagmiljø, der vi jobber tverrfaglig for å gi pasientene best mulig behandling. Vi legger vekt på godt samarbeid, faglig utvikling og et positivt arbeidsmiljø der vi støtter og lærer av hverandre. Vi ser etter deg som tar initiativ og trives med både selvstendig arbeid og samarbeid i team. Du er god på å bygge relasjoner, møter mennesker med respekt og ønsker å bidra til en trygg og meningsfull hverdag for både pasienter og kolleger. Om oss Avdeling rus- og avhengighetsbehandling ved Klinikk psykisk helse og avhengighet har ansvar for tverrfaglig spesialisert rusbehandling (TSB) for Oslos innbyggere og er landets største avdeling innen fagfeltet. Rus- og avhengighetsmedisin er et fagområde i stadig utvikling. Seksjon rus- og avhengighetsbehandling voksen tilbyr et variert og helhetlig behandlingstilbud til voksne med rusmiddelavhengighet. Ved våre to behandlingsenheter tilbyr vi døgnbehandling i et tverrfaglig miljø bestående av leger, sykepleiere, vernepleiere, helsefagarbeidere, psykologer og sosionomer. Fysisk aktivitet er også en viktig del av behandlingstilbudet vårt. Sommervikariatene innebærer arbeid på dag, kveld og natt. Hvem ser vi etter? Hos oss møter du pasienter med sammensatte utfordringer knyttet til rus og avhengighet, psykisk og somatisk helse samt sosiale forhold. Dette gir en variert og lærerik arbeidshverdag med spennende vernepleierfaglige utfordringer. Vi ønsker at du er faglig nysgjerrig, strukturert og opptatt av å gi god og helhetlig pasientbehandling. Du har forståelse for betydningen av god dokumentasjon og ønsker å utvikle din vernepleierfaglige kompetanse. Du bør også være fleksibel og trives i en organisasjon i stadig utvikling, der endringer og nye utfordringer er en naturlig del av arbeidshverdagen. Har du lyst til å bli",
    "categories": []
+  },
+  "08a22eff-9832-42b7-be02-aac28b47eb8a": {
+   "source": "nav",
+   "sourceId": "08a22eff-9832-42b7-be02-aac28b47eb8a",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/08a22eff-9832-42b7-be02-aac28b47eb8a",
+   "company": "Vik Bakeri og Restaurant",
+   "title": "Summer job by the fjord of Norway.",
+   "locations": [
+    "Eidfjord"
+   ],
+   "deadline": "2027-01-31",
+   "rolling": false,
+   "text": "Summer job by the fjord of Norway We are looking for a motivated and enthusiastic Dishwasher / Food Runner to join our bakery and restaurant team for the summer season of 2027. Hva vi ser etter Positive, reliable and punctual. Hardworking, efficient and organised. Able to work well under pressure. A good team player. Proactive and willing to learn. Service-minded with a strong work ethic. Arbeidsoppgaver Washing dishes, glasses, cutlery and kitchen equipment. Maintaining cleanliness and organisation in the kitchen. Delivering food from the kitchen to guests. Clearing, cleaning and preparing tables. Following food safety and hygiene procedures. General cleaning of the areas. Vi tilbyr A varied and exciting summer job. A friendly and inclusive working environment. Training and support. Salary according to agreement. Help with housing",
+   "categories": [
+    "Reiseliv og mat",
+    "Reiseliv, hotell og overnatting",
+    "Ryddehjelp (servise og oppvask)",
+    "Kjøkkenassistenter"
+   ]
   }
  }
 }
