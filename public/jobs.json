@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:43:09.066Z",
+ "generatedAt": "2027-01-02T12:18:39.047Z",
  "sources": [
   {
    "id": "abakus",
@@ -14,7 +14,7 @@
   {
    "id": "nav",
    "ok": true,
-   "count": 86
+   "count": 88
   }
  ],
  "jobs": [
@@ -40,7 +40,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-12-22T12:44:43.023Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "sticos--sommerjobb-i-sticos",
@@ -64,7 +64,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-12-09T19:00:24.191Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "statens-vegvesen--vi-soker-100-sommerstudenter-fra-nord-til-sor",
@@ -98,7 +98,7 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "statsbygg--summer-internship-2027-bruk-kunnskapen-din-til-a-lose-utford",
@@ -122,7 +122,7 @@
    "flags": [],
    "score": 77,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "skatteetaten-it--seks-sommerstudenter-ett-spill-valg-som-far-konsekvenser",
@@ -161,7 +161,7 @@
    "flags": [],
    "score": 83,
    "firstSeen": "2026-12-21T13:03:41.775Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "unleash--summer-internship-unleash",
@@ -187,7 +187,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-12-29T13:35:56.594Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "sparebank-1--internship-gudbrandsdalen",
@@ -213,7 +213,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-12-22T12:44:43.023Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "sparebank-1-lom-og-skjak--internship-teknologi-og-digitalisering",
@@ -239,7 +239,7 @@
    ],
    "score": 39,
    "firstSeen": "2026-12-10T20:56:31.978Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "jane-street--strategy-and-product-internship",
@@ -265,7 +265,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "jane-street--quantitative-trader-internship",
@@ -291,7 +291,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "jane-street--machine-learning-researcher-internship",
@@ -317,7 +317,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "jane-street--linux-engineer-internship",
@@ -343,7 +343,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "jane-street--hardware-engineer-fpga-asic",
@@ -369,7 +369,7 @@
    ],
    "score": 30,
    "firstSeen": "2026-11-14T12:14:30.520Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "gintel-as--summer-internship-2027",
@@ -393,7 +393,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T16:42:56.908Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "autodesk--software-engineering-intern-summer-2027",
@@ -417,7 +417,7 @@
    "flags": [],
    "score": 71,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "jetbrains--jetbrains-internships",
@@ -439,7 +439,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "cisco--software-engineer-summer-internship",
@@ -463,7 +463,7 @@
    "flags": [],
    "score": 71,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "arm-norway-as--summer-internship-programs-2027",
@@ -487,7 +487,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "norconsult-digital-as--sommerjobb-innen-maskinlaering",
@@ -513,7 +513,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "norconsult-digital-as--sommerjobb-innen-teknologi-og-digitalisering",
@@ -539,7 +539,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "optio-incentives--optio-incentives-summer-internship",
@@ -563,7 +563,7 @@
    "flags": [],
    "score": 65,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "sopra-steria--sommerjobb-2027-teknologi",
@@ -590,7 +590,7 @@
    ],
    "score": 36,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   },
   {
    "key": "surplusmap--internship-data-engineer",
@@ -614,7 +614,7 @@
    "flags": [],
    "score": 56,
    "firstSeen": "2026-10-30T18:58:53.273Z",
-   "lastSeen": "2027-01-01T13:43:09.066Z"
+   "lastSeen": "2027-01-02T12:18:39.047Z"
   }
  ]
 }
